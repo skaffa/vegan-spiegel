@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+        content="Vegan-Spiegel, analyse van plantbaseddennis, logische analyse, retoriek ontleden, biologie van de mens, omnivoor, kritisch denken, de-indoctrinatie, natuurlijke kringloop, weerlegging veganisme, autonoom denken, vega, vegan, dennis, plantbaseddennis, kritisch, analyse, ontmasker, retoriek, biologie, context, antropologie, voedingswetenschap, ecologie, morele claims, indoctrinatie, propaganda, Kafka-trap, cognitieve dissonantie, gezonde voeding, dierlijk vet, evolutie, menselijke natuur">
+    <meta name="description" content="De Vegan-Spiegel fileert de retoriek en indoctrinatie van activistisch veganisme. Een scherpe analyse van argumenten op basis van biologie, logica en de menselijke natuur.">
+    <title>Vegan-Spiegel</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        @font-face {
+            font-family: 'kohi';
+            src: url('https://plantbaseddennis.nl/fonts/kohinoorbangla-medium-webfont.woff2');
+        }
+
+        :root {
+            /* Aangepaste kleuren voor Dark Mode: iets minder fel, betere leesbaarheid */
+            --groen: #78c0b5;
+            --groen-lichter: #3a4d4a;
+            /* Gebruikt voor subtiele achtergronden */
+            --groen-licht: #abe9e0;
+            --groen-donker: #60a99d;
+            --groen-achtergrond: #1e2524;
+            /* Donkere variant van zijn mintgroen */
+            --groen-mint: #4a7a72;
+            /* Voor de underlines onder links */
+            --grijs: #b0b0b0;
+            --tekst-wit: #e0e0e0;
+            --achtergrond-diep: #121212;
+            /* De basis body kleur */
+        }
+
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            font-weight: 300;
+        }
+
+        body {
+            background: var(--achtergrond-diep);
+            color: var(--tekst-wit);
+            overflow-x: hidden;
+        }
+
+        .intro {
+            font-size: 1.6rem;
+            line-height: 2.4rem;
+            color: var(--tekst-wit);
+        }
+
+        .blog-detail__contents {
+            background: var(--groen-achtergrond);
+            padding: 1.5rem;
+            margin: 3rem 0;
+            border-radius: 8px;
+            /* Maakt het net even strakker */
+            border: 1px solid rgba(120, 192, 181, 0.2);
+        }
+
+        .blog-detail__contents h4 {
+            color: var(--groen-donker);
+            margin-bottom: .5rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .blog-detail__contents ul li:not(:last-of-type) {
+            margin-bottom: 1rem;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        li:has(a.contents__link) {
+            position: relative;
+        }
+
+        li a {
+            text-decoration: none;
+            font-size: .95rem;
+            color: var(--groen);
+            width: 100%;
+            font-weight: 400;
+            display: inline-block;
+        }
+
+        a:hover {
+            text-decoration: none;
+            color: var(--groen-licht);
+        }
+
+        .blog-detail__contents ul li {
+            list-style: none;
+            font-size: 1.5rem;
+            line-height: .95rem;
+        }
+
+        .blog-detail__text ul li a::after {
+            content: "";
+            bottom: -.1rem;
+        }
+
+        .contents__link::after {
+            content: "";
+            height: 2px;
+            width: 100%;
+            border-radius: 2px;
+            background-color: var(--groen-mint);
+            position: absolute;
+            left: 0;
+            bottom: -0.3rem;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .umb-block-grid__layout-container {
+            max-width: 730px;
+            margin: 4.5rem auto;
+            color: var(--tekst-wit);
+        }
+
+        .container p {
+            margin-bottom: 2.8rem;
+            font-size: 1.2em;
+            color: var(--tekst-wit);
+            line-height: 1.6em;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--groen);
+        }
+
+        p a {
+            position: relative;
+        }
+
+        p a::after {
+            content: "";
+            height: 2px;
+            width: 100%;
+            border-radius: 2px;
+            background-color: var(--groen-mint);
+            position: absolute;
+            left: 0;
+            bottom: -0.3rem;
+            transition: all 0.2s ease-in-out;
+        }
+
+        h3 {
+            font-family: 'kohi';
+            font-size: 1.7rem;
+            color: var(--groen);
+            margin-bottom: .5em;
+        }
+
+        strong {
+            font-weight: bolder;
+            color: var(--groen-licht);
+        }
+
+        .site-header {
+            background: var(--groen-achtergrond);
+            border-bottom: 2px solid var(--groen);
+            padding: 2.5rem 1.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            /* border-radius: 0 0 15px 15px; */
+        }
+
+        .site-header h1 {
+            font-family: 'kohi', sans-serif;
+            color: var(--groen);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .site-header p {
+            max-width: 800px;
+            margin: 0 auto 1.5rem auto;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--tekst-wit);
+        }
+
+        .site-header .source-link {
+            display: inline-block;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--groen-licht);
+            border: 1px solid var(--groen-mint);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .site-header .source-link:hover {
+            background: var(--groen-mint);
+            color: var(--achtergrond-diep);
+        }
+
+        .h {
+            color: #fff;
+            font-size: 3rem;
+            line-height: 4.8rem;
+            margin-bottom: 0;
+            margin-right: auto;
+            position: relative;
+        }
+
+        .h span {
+            display: inline-block;
+            width: 100%;
+            height: 100%;
+            border: .2rem solid #fff;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .h::before {
+            content: "";
+            width: 100vw;
+            height: 100%;
+            position: absolute;
+            top: 1.2rem;
+            right: -1.2rem;
+            background-color: var(--groen);
+            z-index: 0;
+        }
+    </style>
+
+    <style>
+        /* De container voor het argument */
+        /* De container moet relatief zijn voor de sticky berekening */
+        /* De hoofdcontainer van een argument */
+        .argument-flex-container {
+            display: block;
+            /* Terug naar blok, we gebruiken een zwevende kaart */
+            margin-bottom: 5rem;
+            position: relative;
+            width: 100%;
+            transition: background-color 0.4s ease, border-radius 0.4s ease;
+            padding: 2rem;
+        }
+
+        .argument-flex-container.highlight {
+            background-color: rgba(120, 192, 181, 0.08);
+            border-radius: 12px;
+        }
+
+        /* Dennis kolom */
+        .dennis-column {
+            max-width: 730px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* De zwevende logica-kaart */
+        #fixed-logic-card {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            width: 350px;
+            background-color: var(--groen-lichter);
+            border: 1px solid var(--groen);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-sizing: border-box;
+        }
+
+        /* Op zeer brede schermen, centreer de kaart t.o.v. de content */
+        /* We gebruiken een veilige media query om te voorkomen dat de kaart overflowt op kleinere desktop schermen */
+        @media (min-width: 1550px) {
+            #fixed-logic-card {
+                right: calc(50% - 750px);
+            }
+        }
+
+        /* Zorg dat de body geen horizontale scroll krijgt door de fixed kaart */
+        html,
+        body {
+            overflow-x: hidden;
+        }
+
+        #fixed-logic-card.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* Media query voor mobiel: kaart onderaan fixeren */
+        @media (max-width: 1450px) {
+            #fixed-logic-card {
+                position: fixed;
+                top: auto !important;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                width: 100%;
+                max-width: 100%;
+                max-height: 40vh;
+                /* Beperk hoogte op mobiel */
+                transform: translateY(100%);
+                border-radius: 20px 20px 0 0;
+                border: none;
+                border-top: 1px solid var(--groen);
+                margin: 0;
+                padding: 1rem;
+                background-color: #1a2321;
+                box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+                transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+                pointer-events: auto;
+                overflow-y: auto;
+                /* Laat scrollen toe als tekst te lang is */
+            }
+
+            #fixed-logic-card.visible {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            .logic-card-content p {
+                font-size: 0.85rem;
+                line-clamp: none;
+                /* Verwijder beperking, gebruik scroll */
+                -webkit-line-clamp: none;
+                margin-bottom: 1rem;
+            }
+        }
+
+        .card-label {
+            display: block;
+            color: var(--groen);
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .logic-card h3 {
+            font-family: 'kohi', sans-serif;
+            font-size: 1.25rem;
+            margin-top: 0;
+            color: #fff;
+        }
+
+        .logic-card p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: var(--grijs);
+            margin-bottom: 1.5rem;
+        }
+
+        /* De badges/tags */
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .logic-tag {
+            background: rgba(120, 192, 181, 0.15);
+            border: 1px solid var(--groen);
+            color: var(--groen);
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+    </style>
+
+    <style>
+        .disclaimer-box {
+            background-color: rgba(120, 192, 181, 0.05);
+            /* Subtiele tint van je --groen */
+            border-left: 3px solid var(--groen);
+            padding: 1.25rem 1.5rem;
+            margin: 2rem auto 3rem auto;
+            border-radius: 0 4px 4px 0;
+            max-width: 750px;
+            /* Of pas dit aan naar de breedte van je tekstkolom */
+        }
+
+        .disclaimer-box p {
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #d1d1d1;
+            /* Iets lichter voor leesbaarheid op donkere achtergrond */
+            font-style: italic;
+        }
+
+        .disclaimer-box strong {
+            color: var(--groen);
+            font-style: normal;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-start-separator,
+        .article-end-separator {
+            width: 100%;
+            margin: 4rem 0 2rem 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .separator-box {
+            background: rgba(120, 192, 181, 0.03);
+            border: 1px solid rgba(120, 192, 181, 0.1);
+            border-radius: 8px;
+            padding: 2rem 4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2rem;
+            max-width: 600px;
+            width: 90%;
+        }
+
+        .article-start-separator span,
+        .article-end-separator span {
+            color: var(--groen);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 600;
+        }
+
+        .article-start-separator .arrows,
+        .article-end-separator .arrows {
+            color: var(--groen);
+            font-size: 1.8rem;
+        }
+
+        .article-start-separator .arrows {
+            animation: bounce 2s infinite;
+        }
+
+        .article-end-separator {
+            margin: 4rem 0 0 0;
+        }
+
+        .article-end-separator .separator-box {
+            padding: 1.5rem 4rem;
+        }
+
+        /* Styling voor gedeactiveerde links (zonder href) */
+        a:not([href]) {
+            color: var(--grijs);
+            text-decoration: underline dotted;
+            cursor: help;
+            position: relative;
+            display: inline-block;
+            transition: color 0.3s ease;
+        }
+
+        a:not([href]):hover {
+            color: var(--groen-donker);
+        }
+
+        /* Tooltip voor desktop */
+        @media (min-width: 1025px) {
+            a:not([href]):hover::after {
+                content: attr(data-tooltip);
+                position: absolute;
+                bottom: calc(100% + 10px);
+                left: 50%;
+                transform: translateX(-50%);
+                background-color: #2a2a2a;
+                color: #ffffff !important;
+                padding: 3px 6px;
+                border-radius: 4px;
+                font-size: 0.75rem;
+                font-weight: 500;
+                white-space: nowrap;
+                z-index: 99999;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+                pointer-events: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: max-content;
+                height: auto;
+                min-height: 20px;
+                border: 1px solid rgba(120, 192, 181, 0.4);
+                line-height: normal;
+                text-align: center;
+                visibility: visible;
+            }
+
+            a:not([href]):hover::before {
+                content: "";
+                position: absolute;
+                bottom: calc(100% + 4px);
+                left: 50%;
+                transform: translateX(-50%);
+                border-width: 6px 6px 0 6px;
+                border-style: solid;
+                border-color: #2a2a2a transparent transparent transparent;
+                z-index: 99999;
+                pointer-events: none;
+                display: block;
+                visibility: visible;
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(10px);
+            }
+
+            60% {
+                transform: translateY(5px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="fixed-logic-card"></div>
+    <header class="site-header">
+        <div class="container">
+            <h1>De Vegan-Spiegel</h1>
+            <p>
+                Een kritische analyse van de 23 argumenten van Dennis. Wij filteren de logica,
+                ontmaskeren de retoriek en bieden de ontbrekende biologische context.
+            </p>
+            <p><i>Bepaalde links in het originele artikel zijn uitgeschakeld; deze leiden naar irrelevante pagina's en leiden af van de kern van deze analyse.</i></p>
+            <p>Ter afronding van deze analyse deel ik onderaan de pagina een slotwoord over de mens als integraal
+                onderdeel van de natuur.</p>
+            <a href="https://plantbaseddennis.nl/nl/tips/alle-argumenten-tegen-veganisme/" class="source-link"
+                target="_blank">
+                ➔ Bekijk de originele bron
+            </a>
+        </div>
+    </header>
+    <div class="disclaimer-box">
+        <p><strong>Belangrijke kanttekening</strong> In deze analyses refereer ik veelvuldig aan 'veganisme'. Hiermee
+            doel ik specifiek op de activistische en dogmatische stroming, zoals in de teksten van Dennis. Wat mensen in
+            de privésfeer eten of geloven is een zaak van persoonlijke autonomie; waar het hier om gaat, is het fileren
+            van de retoriek die die keuze aan anderen wil opdringen.</p>
+    </div>
+    <div class="article-start-separator">
+        <div class="separator-box">
+            <span>Start Dennis' artikel</span>
+            <div class="arrows">↓ ↓ ↓</div>
+        </div>
+    </div>
+    <h1 class="h" id="hh"><span>Alle argumenten tegen veganisme</span></h1>
+    <div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item" data-content-element-type-alias="blockText"
+            data-content-element-type-key="26ca910e-7f3c-426b-acd7-f6b623276a3a"
+            data-element-udi="4eaf281e-347f-43f0-953f-0bed30006adf" data-col-span="12" data-row-span="1"
+            style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+            <section class="block__text" id="intro">
+                <div class="container">
+                    <div class="col">
+                        <p><span class="intro">Het moeilijkste aspect van de switch naar een vegan lifestyle, is dat je
+                                je als veganist staande moet houden in een nog-niet-vegan omgeving. Om je daarbij te
+                                helpen, heb ik op deze pagina mijn antwoorden op een rijtje gezet op de argumenten die
+                                je het vaakst om je oren krijgt. Want wat blijkt: er is geen enkel goed argument om
+                                dierlijke producten te eten in onze samenleving.</span>
+                        <div class="blog-detail__contents">
+                            <h4>Direct naar</h4>
+                            <ul>
+                                <li><a href="#1vleesendierlijkeproductenetenisnatuurlijkmensenzijnomnivorenikbeneenechteoermanofvrouw"
+                                        class="contents__link">1. Vlees en dierlijke producten eten is natuurlijk /
+                                        mensen zijn omnivoren / ik ben een echte oerman of -vrouw.</a></li>
+                                <li><a href="#2vleesenanderedierlijkeproductenzijnnodigomgezondenfitteblijven"
+                                        class="contents__link">2. Vlees en andere dierlijke producten zijn nodig om
+                                        gezond en fit te blijven.</a></li>
+                                <li><a href="#3sommigebelangrijkevoedingsstoffenzittenalleenindierlijkeproductenendaarommoetenveganistensupplementenslikkenendatisonnatuurlijk"
+                                        class="contents__link">3. Sommige belangrijke voedingsstoffen zitten alleen in
+                                        dierlijke producten en daarom moeten veganisten supplementen slikken (en dat is
+                                        onnatuurlijk).&nbsp;</a></li>
+                                <li><a href="#4vleesendierlijkeproductenetenisnormaaliedereendoethet"
+                                        class="contents__link">4. Vlees en dierlijke producten eten is normaal, iedereen
+                                        doet het.</a></li>
+                                <li><a href="#5vleeskaaseneierenzijnlekkerikhoudchtvanvlees" class="contents__link">5.
+                                        Vlees, kaas en eieren zijn lekker, ik houd écht van vlees.&nbsp;</a></li>
+                                <li><a href="#6watikeetiseenpersoonlijkekeuzedatmoetjerespecteren"
+                                        class="contents__link">6. Wat ik eet, is een persoonlijke keuze. Dat moet je
+                                        respecteren.</a></li>
+                                <li><a href="#7ikwilanderenniksopleggenalsikkometenveganistenforcerenhunkeuzesenideologieopanderen"
+                                        class="contents__link">7. ik wil anderen niks opleggen (als ik kom eten) /
+                                        Veganisten forceren hun keuzes en ideologie op anderen&nbsp;</a></li>
+                                <li><a href="#8iedereenisvrijomeigenkeuzetemaken" class="contents__link">8. Iedereen is
+                                        vrij om eigen keuze te maken</a></li>
+                                <li><a href="#9veganistenproberenmijaltijdschuldigtelatenvoelen"
+                                        class="contents__link">9. Veganisten proberen mij altijd schuldig te laten
+                                        voelen.</a></li>
+                                <li><a href="#10veganistenvoelenzichsuperieur" class="contents__link">10. Veganisten
+                                        voelen zich superieur.</a></li>
+                                <li><a href="#11veganistenzijnaltijdzofelenbekritiserend" class="contents__link">11.
+                                        Veganisten zijn altijd zo fel en bekritiserend.</a></li>
+                                <li><a href="#12zezijnvoordatdoelgefoktalswezenietzoudenetendanhaddenzeooknietbestaanwedoenzeeenplezierdoorhenhetleventeschenken"
+                                        class="contents__link">12. Ze zijn voor dat doel gefokt / Als we ze niet zouden
+                                        eten, dan hadden ze ook niet bestaan / we doen ze een plezier door hen het leven
+                                        te schenken&nbsp;</a></li>
+                                <li><a href="#13alswezenietopetendanoverpopulerenzedewereldkomenerteveel"
+                                        class="contents__link">13. Als we ze niet opeten, dan overpopuleren ze de wereld
+                                        / komen er te veel.</a></li>
+                                <li><a href="#14alswestoppenmetzetefokkendanstervenzeuit" class="contents__link">14. Als
+                                        we stoppen met ze te fokken, dan sterven ze uit.</a></li>
+                                <li><a href="#15dierenetenelkaarookduswaaromzoudenwijdatnietmogenleeuwenetenookvleesgajeroofdierenookplantaardiglateneten"
+                                        class="contents__link">15. Dieren eten elkaar ook, dus waarom zouden wij dat
+                                        niet mogen? / leeuwen eten ook vlees / ga je roofdieren ook plantaardig laten
+                                        eten?</a></li>
+                                <li><a href="#16wijzijnnoueenmaalintelligentersurvivalofthefittest"
+                                        class="contents__link">16. Wij zijn nou eenmaal intelligenter / Survival of the
+                                        fittest.</a></li>
+                                <li><a href="#17maarplantenvoelenookpijn" class="contents__link">17. Maar planten voelen
+                                        ook pijn.</a></li>
+                                <li><a href="#18dierenlijdennietzoalswijdoen" class="contents__link">18. Dieren lijden
+                                        niet zoals wij doen.</a></li>
+                                <li><a href="#19ikkiesalheelbewustvoorbeterdierenwelzijnbiologisch3sterrenhumaangeslachtalshetdiereengoedlevenheeftgehaddanishetgoed"
+                                        class="contents__link">19. Ik kies al heel bewust voor beter dierenwelzijn:
+                                        biologisch, 3-sterren, humaan geslacht / Als het dier een goed leven heeft
+                                        gehad, dan is het goed.</a></li>
+                                <li><a href="#20jekuntmensenenanderedierennietaanelkaargelijkstellenjemoetdierennietbehandelenalsmensen"
+                                        class="contents__link">20. Je kunt mensen en andere dieren niet aan elkaar
+                                        gelijk stellen / je moet dieren niet behandelen als mensen.</a></li>
+                                <li><a href="#21demensheidheeftwelgrotereproblemenlatenweeerstdemensenhelpenjekuntnietiedereenhelpenmensenrechtenzijnbelangrijker"
+                                        class="contents__link">21. De mensheid heeft wel grotere problemen / laten we
+                                        eerst de mensen helpen / je kunt niet iedereen helpen / mensenrechten zijn
+                                        belangrijker.</a></li>
+                                <li><a href="#22maarhetistraditievleesendierlijkeproductenmakeneenbelangrijkonderdeeluitvantradities"
+                                        class="contents__link">22. Maar het is traditie – vlees en dierlijke producten
+                                        maken een belangrijk onderdeel uit van tradities.</a></li>
+                                <li><a href="#23ikeetalmindervlees" class="contents__link">23. Ik eet al minder
+                                        vlees.</a></li>
+                            </ul>
+                        </div>
+                        </p>
+                        <p>Het vinden van praktische informatie, vegan versies van je favoriete recepten of producten en
+                            vegan-friendly-restaurants is écht niet het moeilijkste deel van veganistisch leven of
+                            plantaardig eten. Daar heb je Google en de vele informatieve platforms en blogs voor. Het
+                            moeilijkste is het vinden van de juiste reacties op alle argumenten tegen veganisme van
+                            onwetende, onbegrijpende en vaak afkeurende familie, vrienden en collega’s.</p>
+                        <p>In mijn ervaring gelooft men deze argumenten vaak niet eens écht zelf, maar komen ze vanuit
+                            een onbewuste zelfverdedigingsreactie om het eigen gedrag goed te praten en zo dat akelige
+                            gevoel van cognitieve dissonantie te vermijden. Het ego komt vanzelf met smoesjes om het
+                            huidige gedrag te rechtvaardigen om de eigen integriteit (= het gedrag is in lijn met je
+                            waarden) te verdedigen. Moeten veranderen zou namelijk gelijkstaan aan afkeuren hoe men nu
+                            leeft. En dat vindt het ego lastig.</p>
+                        <p>Pas wanneer iemand met een bepaald gedrag stopt, kan die het rationeel en objectief
+                            veroordelen. Carnisten die van de arts geen dierlijke producten meer mogen eten, gaan vaak
+                            daarna ineens de morele redenen voor dier, mens en planeet inzien en voelen. Wees dus
+                            begrijpend en informerend. Jij bent waarschijnlijk ook niet als veganist geboren en hebt
+                            vast ook nog even je eigen gedrag goedgepraat met dezelfde drogredenen en smoesjes, terwijl
+                            je eigenlijk diep van binnen al beter wist.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- <div class="umb-block-grid__layout-item" data-content-element-type-alias="blockImages"
+            data-content-element-type-key="1430ec22-7fe0-4063-86e1-2f727b1b9a14"
+            data-element-udi="b897b2f5-b733-4dac-a932-1f8c07a80db3" data-col-span="12" data-row-span="1"
+            style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+            <section class="block__images">
+                <div class="container">
+                    <div class="col">
+                        <div class="images__single">
+                            <img src="/media/cisfder3/img_5364.jpg?width=800&amp;v=1d862e626008cc0"
+                                class="img-responsive"
+                                data-src-lg="/media/cisfder3/img_5364.jpg?width=800&amp;v=1d862e626008cc0"
+                                data-src-sm="/media/cisfder3/img_5364.jpg?width=600&amp;v=1d862e626008cc0"
+                                alt="IMG 5364">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div> -->
+        <div class="umb-block-grid__layout-item" data-content-element-type-alias="blockText"
+            data-content-element-type-key="26ca910e-7f3c-426b-acd7-f6b623276a3a"
+            data-element-udi="d56607e5-d9fb-468b-a961-a015149a58ca" data-col-span="12" data-row-span="1"
+            style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+            <section class="block__text">
+                <div class="container">
+                    <div class="col">
+                        <p><strong><em>Tip! Liever luisteren? Veel van deze argumenten bespreek en beantwoord ik ook in
+                                    verschillende podcasts en interviews. <a 
+                                        data-tooltip="Deze link is uitgeschakeld" title="Media en interviews">Klik hier</a> voor optredens in verschillende
+                                    media.&nbsp;</em></strong></p>
+                        <p>Mijn doel met deze pagina is ook niet om overal discussies te starten, maar om jou als
+                            (beginnend) veganist uit te rusten met logische, rationele en onderbouwde reacties op alle
+                            drogredenen en onjuiste argumenten die je om je oren krijgt. Helaas ligt de bewijskracht
+                            vaak bij de minderheid (veganisten) en niet bij de huidige norm (carnisten). Eén verkeerd
+                            antwoord of onbeantwoorde vraag en de dominante meerderheid zegt ‘zie je nou’. Andersom is
+                            dat niet het geval. Met de juiste antwoorden in het achterhoofd én de wetenschap dat er
+                            werkelijk geen enkel valide argument is om de consumptie van dierlijke producten te
+                            rechtvaardigen, sta je steviger in je schoenen, word jij een betere vertegenwoordiger van
+                            veganisme en kun je meer betekenen voor de dieren.</p>
+                        <p>Ik laat mij veel inspireren door Ed Winters (<a rel="noopener"
+                                href="https://www.instagram.com/earthlinged/" target="_blank">Earthling Ed</a>), <a
+                                rel="noopener" href="https://www.instagram.com/drmelaniejoy/" target="_blank">Melanie
+                                Joy</a>, <a href="https://www.instagram.com/peter__singer/">Peter Singer</a>, <a
+                                rel="noopener" href="https://www.instagram.com/matthieu_ricard/"
+                                target="_blank">Matthieu Ricard</a>, Floris van den Berg en vele anderen. Bekijk hun
+                            accounts en <a rel="noopener" data-tooltip="Deze link is uitgeschakeld" target="_blank">boeken</a> ook, waar ze veel
+                            inspiratie delen.</p>
+                        <p><em>*In sommige antwoorden gebruik ik analogieën om de logica van mijn antwoord extra
+                                duidelijk te maken. Soms noem ik daarbij andere vormen van onrecht waarbij het gelukkig
+                                voor vrijwel iedereen kraakhelder is dat het om vreselijk onrecht gaat. Ik wil met deze
+                                analogieën op geen enkele manier afdoen aan het leed van de slachtoffers van deze
+                                overduidelijke vormen van onrecht. Ik wil het leed van slachtoffers van verschillende
+                                vormen van onrecht ook niet 1-op-1 met elkaar vergelijken. Dat kun je nooit vergelijken
+                                en daar gaat het ook niet om. Het is geen hiërarchisch wedstrijdje lijden. Het gaat om
+                                de logica en consistentie van onze reactie op onrecht. Het gaat om het tegengaan van
+                                onrecht en leed waar dat kan. </em></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- <div class="umb-block-grid__layout-item" data-content-element-type-alias="blockImages"
+            data-content-element-type-key="1430ec22-7fe0-4063-86e1-2f727b1b9a14"
+            data-element-udi="d6d13f54-7fb5-4dda-b288-be9436ca8c89" data-col-span="12" data-row-span="1"
+            style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+            <section class="block__images">
+                <div class="container">
+                    <div class="col">
+                        <div class="images__single">
+                            <img src="/media/4szbgd5i/img_3065.jpg?width=800&amp;v=1d89a68e6071610"
+                                class="img-responsive"
+                                data-src-lg="/media/4szbgd5i/img_3065.jpg?width=800&amp;v=1d89a68e6071610"
+                                data-src-sm="/media/4szbgd5i/img_3065.jpg?width=600&amp;v=1d89a68e6071610"
+                                alt="IMG 3065">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div> -->
+        <div class="umb-block-grid__layout-item" data-content-element-type-alias="blockText"
+            data-content-element-type-key="26ca910e-7f3c-426b-acd7-f6b623276a3a"
+            data-element-udi="a9cd7f8b-640c-4ce5-97f2-e7db3767ec46" data-col-span="12" data-row-span="1"
+            style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+            <section class="block__text">
+                <div class="container">
+                    <div class="col">
+                        <h3
+                            id="1vleesendierlijkeproductenetenisnatuurlijkmensenzijnomnivorenikbeneenechteoermanofvrouw">
+                            1. Vlees en dierlijke producten eten is natuurlijk / mensen zijn omnivoren / ik ben een
+                            echte oerman of -vrouw.</h3>
+                        <p>Gedurende 99% van de evolutie van de mens bestond ons dieet vrijwel uitsluitend uit fruit,
+                            aangevuld met bladgroen, noten en zaden. Pas in de laatste flits zijn we steeds meer
+                            dierlijke producten gaan eten. Ons hele lichaam is gebouwd voor een frugivoor dieet. Van ons
+                            natuurlijke gereedschap (tanden en klauwen) tot ons verteringstelsel en metabolisme.</p>
+                        <p><a rel="noopener" href="/nl/blogs/food-for-thought/het-natuurlijke-dieet-van-de-mens/"
+                                target="_blank" title="Het natuurlijke dieet van de mens">Lees hier meer</a> over het
+                            natuurlijke dieet van de mens.</p>
+                        <p>Vlees eten is dus absoluut niet ‘natuurlijk’ voor de mens. Maar “natuurlijk” staat ook niet
+                            gelijk aan “goed” of “juist”. Dat is een <strong>naturalistische drogreden (naturalistic
+                                fallacy)</strong>, dus dat moet je per situatie logisch en moreel beoordelen. Moord,
+                            verkrachting, diefstal en een hoge kindersterfte zijn natuurlijk. Tandenborstels,
+                            elektriciteit, gezondheidszorg, supermarkten en een fiets zijn niet natuurlijk. Veel
+                            belangrijker dan de vraag of het eten van vlees en dierlijke producten natuurlijk voor ons
+                            is, is dus de vraag of het nodig is.</p>
+                        <h3 id="2vleesenanderedierlijkeproductenzijnnodigomgezondenfitteblijven">2. Vlees en andere
+                            dierlijke producten zijn nodig om gezond en fit te blijven.</h3>
+                        <p>De grootste organisatie van voedingsdeskundigen en diëtisten in de wereld, the Academy of
+                            Nutrition and Dietetics, concludeert dat een goed gepland plantaardig dieet <a
+                                href="/nl/waarom-vegan/voor-je-gezondheid/" title="Voor je gezondheid">gezond en
+                                geschikt is en grote gezondheidsvoordelen biedt</a> voor mensen van alle leeftijden en
+                            in elke levensfase, inclusief zwangerschap, borstvoedingsperiode, kindertijd, adolescentie
+                            en voor atleten. Ook de WHO en FAO geven aan dat een plantaardig voedingspatroon chronische
+                            ziekten kan voorkomen en vertragen. Grootschalige studies tonen aan dat veganisten gemiddeld
+                            de beste bloeddruk en BMI hebben. Plantaardig eten kan bovendien je <a rel="noopener"
+                                href="/nl/waarom-vegan/voor-je-gezondheid/sportprestaties/" target="_blank"
+                                title="Sportprestaties">sportprestaties</a> verbeteren.</p>
+                        <p>Het eten van vlees en andere dierlijke producten resulteert in een significant hogere kans op
+                            vroegtijdige sterfte en vele ziekten, waaronder <a
+                                href="/nl/waarom-vegan/voor-je-gezondheid/kanker/" title="Kanker">kanker</a>, <a
+                                rel="noopener" href="/nl/waarom-vegan/voor-je-gezondheid/hart-en-vaatziekten/"
+                                target="_blank" title="Hart- en vaatziekten">hart- en vaatziekten</a>, <a rel="noopener"
+                                href="/nl/waarom-vegan/voor-je-gezondheid/nog-veel-meer/" target="_blank"
+                                title="Nog veel meer">diabetes</a>, <a rel="noopener"
+                                href="/nl/waarom-vegan/voor-je-gezondheid/nog-veel-meer/" target="_blank"
+                                title="Nog veel meer">longziekten en cognitieve ziekten</a>.</p>
+                        <p>Daarnaast laten de miljoenen veganisten wereldwijd zien dat je geen dierlijke producten nodig
+                            hebt. Zij hebben de beste BMI, de laagste bloeddruk, minder kanker en hart- en vaatziekten
+                            en worden ouder. Steeds meer onderzoek toont daarnaast aan dat plantaardig eten je
+                            sportprestaties drastisch kan verbeteren en steeds meer topsporters switchen dan ook naar
+                            plantaardig.</p>
+                        <p>Je hebt dierlijke producten dus op geen enkele manier nodig om gezond en fit te blijven.<a
+                                rel="noopener" href="/nl/waarom-vegan/voor-je-gezondheid/" target="_blank"
+                                title="Voor je gezondheid"> Lees hier</a> meer over de voordelen van plantaardig eten en
+                            de nadelen van dierlijke producten voor je gezondheid.</p>
+                        <h3
+                            id="3sommigebelangrijkevoedingsstoffenzittenalleenindierlijkeproductenendaarommoetenveganistensupplementenslikkenendatisonnatuurlijk">
+                            3. Sommige belangrijke voedingsstoffen zitten alleen in dierlijke producten en daarom moeten
+                            veganisten supplementen slikken (en dat is onnatuurlijk).&nbsp;</h3>
+                        <p>Er is geen enkele voedingsstof waar je vlees of andere dierlijke producten voor nodig hebt.
+                            We kunnen alles uit een plantaardig voedingspatroon halen.</p>
+                        <p>De dieren maken die voedingsstoffen echt niet zelf, maar halen deze meestal ook weer uit
+                            planten. De inefficiënte tussenpersoon kun je er beter tussenuit halen, want deze geeft je
+                            de voedingsstoffen in een ongezond pakketje vol verzadigde vetten en ziekmakende stoffen en
+                            haalt al het gezonde, zoals vitaminen en vezels, eruit voor zichzelf. De reden dat
+                            veganisten op sommige voedingsstoffen moeten letten, is omdat we anders zijn gaan eten en
+                            leven dan waar ons lichaam zich door miljoenen jaren evolutie op heeft ingesteld.</p>
+                        <p><a rel="noopener" href="/nl/tips/voedingsstoffen/vitamine-b12/" target="_blank"
+                                title="Vitamine B12">Vitamine B12</a> wordt niet gemaakt door dieren, maar door
+                            bacteriën in oppervlaktewater en in de grond. Dit krijgen we tegenwoordig te weinig binnen,
+                            o.a. doordat we ons eten, drinken en onze handen grondig wassen. Dieren in de veehouderij
+                            eten tegenwoordig ook vaak gereinigd veevoer uit de Amazone en drinken schoon water,
+                            waardoor zij zelf B12-tekorten oplopen en supplementen krijgen. Vitamine B12 uit dierlijke
+                            producten is dus vaak ook een supplement, maar dan in een zeer ongezond, vervuilend,
+                            gevoelig en onschuldig pakketje. B12 uit een supplement is veel goedkoper, efficiënter en
+                            gezonder dan B12 uit dierlijke producten.</p>
+                        <p>Een plantaardig voedingspatroon bevat meer dan genoeg eiwitten van goede kwaliteit en ook
+                            alle essentiële aminozuren.<a rel="noopener" href="/nl/tips/voedingsstoffen/ijzer/"
+                                target="_blank" title="IJzer"> IJzer</a> en <a href="/nl/tips/voedingsstoffen/calcium/"
+                                title="Calcium">calcium</a> kun je ook beter uit plantaardige bronnen halen. Omega-3 kun
+                            je veel beter direct halen uit de algen die het maken, in plaats van uit de tussenpersoon
+                            (vis) vol kankerverwekkende stoffen en toxines.</p>
+                        <p>Voor vitamine D pak je genoeg zonlicht en slik je in de wintermaanden een supplement
+                            (veganist of niet!) en calcium kun je veel beter uit een plantaardig pakketje vol vezels en
+                            vitaminen halen in plaats van uit een dierlijk pakketje vol dierlijke vetten en eiwitten die
+                            je kans op kanker, hart- en vaatziekten en vroegtijdige sterfte drastisch verhogen.</p>
+                        <h3 id="4vleesendierlijkeproductenetenisnormaaliedereendoethet">4. Vlees en dierlijke producten
+                            eten is normaal, iedereen doet het.</h3>
+                        <p>Wat op dit moment normaal is of wat ‘iedereen doet’, is slechts een feitelijke constatering
+                            en zegt niks over de morele waarde of de juistheid ergens van. Dat is een <strong><em>ad
+                                    populum</em> drogreden (massadrogreden)</strong>. Een norm is ook slechts een
+                            momentopname, want wat normaal is verandert continu.</p>
+                        <p>Ga maar eens na wat in het verleden allemaal normaal/de norm is geweest en waar we het nu
+                            allemaal over eens zijn dat het verkeerd en verwerpelijk is. Slavernij, kolonialisme,
+                            heksenjacht, homogenezingskampen, verkrachting, enzovoorts. Dat iets de huidige norm is, is
+                            dus geen morele rechtvaardiging.</p>
+                        <h3 id="5vleeskaaseneierenzijnlekkerikhoudchtvanvlees">5. Vlees, kaas en eieren zijn lekker, ik
+                            houd écht van vlees.&nbsp;</h3>
+                        <p>Ik hield ook écht van alle dierlijke producten en at ze elke dag bij iedere maaltijd.</p>
+                        <p>Zintuiglijk plezier, waaronder lekkere smaak, gevoel, geur of een mooi zicht of geluid, is
+                            nooit een morele rechtvaardiging om een ander te mishandelen, uit te buiten, te penetreren,
+                            toe te eigenen of te doden.</p>
+                        <p>Bedenk maar wat we volgens die logica allemaal zouden goedkeuren. Zou ik een hond mogen doden
+                            omdat ik vind dat dat lekker ruikt? Zou ik iemand mogen verkrachten omdat ik vind dat dat
+                            lekker voelt? Zou ik iemand mogen mishandelen omdat ik geniet van het geluid? Nee, want
+                            zintuiglijk plezier is geen morele rechtvaardiging om een ander te doen lijden en de
+                            lichamelijke zelfbeschikking af te nemen.</p>
+                        <p>De smaak van een maaltijd van enkele minuten, die je kort daarna weer bent vergeten, mag
+                            nooit meer waard mogen zijn dan de vrijheid, lichamelijke zelfbeschikking en het leven van
+                            een ander. De smaak van vlees of kaas kan voor jou nooit belangrijker zijn dan het leven is
+                            voor een dier. Je zult je kaasje nooit meer kunnen missen dan een moeder en haar pasgeboren
+                            kalf elkaar moeten missen in de zuivelindustrie.</p>
+                        <p>Voor gewoonte en gemak geldt hetzelfde. Deze hedonische redenen zijn geen morele
+                            rechtvaardiging voor het uitbuiten, mishandelen en doden van een ander. Pas die logica maar
+                            eens toe op andere situaties. Zou ik mensen tot slaaf mogen maken omdat ik eraan gewend ben
+                            en het handiger is? Zou ik seksueel geweld mogen toepassen omdat dat makkelijker is dan
+                            iemand's hart winnen? Nee.&nbsp;</p>
+                        <p>Daarnaast, voor alles bestaat tegenwoordig een vegan variant of alternatief dat vrijwel
+                            hetzelfde (of anders, maar ook heel lekker) smaakt, dezelfde beleving geeft, makkelijk te
+                            krijgen is en waar je snel aan gewend bent. Google het en je vindt het. De lekkere smaak
+                            komt bovendien vrijwel nooit van het stukje vlees of dierlijke product, maar van de kruiden
+                            en sausjes. En die zijn (er) allemaal plantaardig.</p>
+                        <h3 id="6watikeetiseenpersoonlijkekeuzedatmoetjerespecteren">6. Wat ik eet, is een persoonlijke
+                            keuze. Dat moet je respecteren.</h3>
+                        <p><span>Vrijwel elke keuze die we maken is een persoonlijke keuze, maar dat zegt dus niks over
+                                de morele waarde of juistheid ervan.</span><span> Het eten van vlees en andere dierlijke
+                                producten is inderdaad een persoonlijke keuze, net zoals het een persoonlijke keuze is
+                                om een hond te trappen, een kind te slaan of een oud vrouwtje te beroven.</span></p>
+                        <p><span>Iedereen is vrij om alles te doen en persoonlijke keuzes te maken, totdat die keuzes
+                                nadelige gevolgen hebben voor anderen. Hoe ‘persoonlijk’ is die keuze dan nog? Vergeet
+                                je dan niet iemand? </span></p>
+                        <p><span>En als wat je eet een persoonlijke keuze is, waarom zou je dan kiezen voor de meest
+                                wrede, gewelddadige, ongezonde en vervuilende optie terwijl er duizenden alternatieven
+                                in dezelfde supermarkt liggen? Zie ook argument 8.</span></p>
+                        <h3 id="7ikwilanderenniksopleggenalsikkometenveganistenforcerenhunkeuzesenideologieopanderen">7.
+                            ik wil anderen niks opleggen (als ik kom eten) / Veganisten forceren hun keuzes en ideologie
+                            op anderen&nbsp;</h3>
+                        <p>Juist als je anderen niks wilt opleggen, dan is een vegan leefstijl logisch. Het is niet zo
+                            dat veganisten hun keuzes op carnisten forceren, maar carnisten forceren hun keuzes wel op
+                            anderen. Op 70 miljard dieren per jaar bijvoorbeeld. In Nederland zijn dat er 650 miljoen,
+                            dus 1,8 miljoen per dag</p>
+                        <p>Als veganisten opkomen voor dierenrechten en zich daarover uitspreken, dan heeft de vleeseter
+                            nog altijd de vrije keuze om daar wel of niet op in te gaan of iets mee te doen, om te eten
+                            wat hij wil of om niet met de veganist te eten (als hij echt zó principieel tegen een
+                            plantaardige maaltijd is).</p>
+                        <p>Maar als een vleeseter ervoor kiest om vlees te eten of een vegan-minded persoon kiest ervoor
+                            om toch maar dierlijke producten te eten om anderen maar niks op te leggen, dan heeft een
+                            dier in de veehouderij geen enkele keuze of vrijheid. Door de keuze om dierlijke producten
+                            te consumeren, wordt het dier opgelegd om in een krappe kooi of stal te leven, in een
+                            volgeladen vrachtwagen geforceerd te worden en in het slachthuis met geweld de gaslift in te
+                            worden gejaagd.</p>
+                        <p>Als je anderen niks wilt opleggen, dan blijf je staan achter veganisme. Het kleine ongemak
+                            dat jij of de andere persoon daardoor ervaart, kan nooit erger zijn en mag nooit zwaarder
+                            wegen dan de stress en het leed dat dieren ervaren op transport en in het slachthuis. Leg
+                            anderen dat leed dus niet op door uit angst voor ongemak, de ander ‘niet tot last te willen
+                            zijn’ en toch maar dierlijke producten te eten. De andere persoon heeft alle keuzevrijheid
+                            om daarop te reageren. &nbsp;</p>
+                        <h3 id="8iedereenisvrijomeigenkeuzetemaken">8. Iedereen is vrij om eigen keuze te maken</h3>
+                        <p>Het zijn juist de veganisten die de keuzevrijheid van anderen respecteren. Ze respecteren de
+                            keuzevrijheid van de 70 miljard veedieren die jaarlijks worden geslacht, want geen enkel
+                            dier kiest zelf voor het slachthuis. Ze respecteren de vrijheid van een moederkoe om haar
+                            kalf te mogen verzorgen en voeden met haar borstmelk en van een leghen om natuurlijk gedrag
+                            te vertonen. Geen enkel dier kiest ervoor om geslacht te worden en die keuzevrijheid
+                            respecteren we.</p>
+                        <p>De mensen die door klimaatverandering hun thuis of inkomen gaan verliezen, de mensen die te
+                            maken krijgen met waterschaarste omdat ze veehouderij het gross van de voorraad verbruikt,
+                            de mensen die dichtbij veehouderijen wonen en ziek worden van de giftige uitstoten, de
+                            (inheemse) bewoners van bos- en natuurgebieden die worden verwoest voor de veehouderij,
+                            hebben allemaal geen keuze door de keuze van de vleeseter.</p>
+                        <p>Iedereen is inderdaad vrij om z’n eigen keuzes te maken, totdat er een slachtoffer in het
+                            spel is die bescherming verdient. We zeggen ook niet over een kindermishandelaar of een
+                            verkrachter dat, hoewel het niet jouw keuze zou zijn, ieder z’n eigen keuze mag maken en je
+                            die keuze respecteert.</p>
+                        <p>Als mensen die dierlijke producten eten het vrije-keuze-argument geven, kun je hen vragen
+                            wiens keuzevrijheid zij nou echt belangrijk vinden en respecteren, behalve die van henzelf.
+                        </p>
+                        <h3 id="9veganistenproberenmijaltijdschuldigtelatenvoelen">9. Veganisten proberen mij altijd
+                            schuldig te laten voelen.</h3>
+                        <p>Het schuldgevoel dat veganisten veroorzaken bij mensen die dierlijke producten eten, komt
+                            puur doordat de persoon ergens in het achterhoofd al beseft dat er iets flink fout is aan
+                            wat we dieren daarvoor aandoen. Waarschijnlijk heeft die persoon weleens slachthuisbeelden
+                            gezien of op een andere manier informatie over de veehouderij tot zich gekregen, maar heeft
+                            diegene dit onderdrukt of excuusjes voor gevonden om niet te hoeven veranderen en de
+                            cognitieve dissonantie te onderdrukken. De veganist die om ethische redenen geen dierlijke
+                            producten eet, herinnert hen daaraan en dat is irritant. Een veganist die puur voor de eigen
+                            gezondheid&nbsp;of op advies van de arts plantaardig eet, vindt men minder confronterend.
+                        </p>
+                        <p>Als iemand zegt dat die om ethische redenen geen brood eet omdat hij/zij het zielig vindt
+                            voor brood, dan zouden broodeters zich daar niks van aantrekken en er geen schuldgevoel van
+                            krijgen. Bij dierlijke producten is dat anders, omdat ze diep van binnen beseffen dat het
+                            klopt.&nbsp;</p>
+                        <h3 id="10veganistenvoelenzichsuperieur">10. Veganisten voelen zich superieur.</h3>
+                        <p>Het hele idee achter veganisme is precies het tegenovergestelde. Veganisten eten geen
+                            dierlijke producten, juist omdat zij inzien dat zij niet het middelpunt van het universum
+                            zijn en rekening willen houden met de dieren, de medemens, de natuur en de volksgezondheid.
+                            De hele wereld wordt er slechter van, behalve de consument die kort geniet van de smaak.</p>
+                        <p>Veganisten eten geen dierlijke producten, omdat zij geloven dat die ene maaltijd of snack -
+                            nee sterker nog: dat ene smaakje of makkelijk te vervangen ingrediënt IN die ene maaltijd of
+                            snack - nooit meer waard kan zijn voor hen dan het leven waard is voor het dier. Veganisten
+                            vinden dat het lichte ongemak voor hen, zoals een vraag stellen aan de ober, wennen aan een
+                            nieuwe smaak of een ingrediëntenlijstje lezen in de supermarkt, in het niet valt bij een
+                            leven lang lijden en uitbuiting van een ander. Veganisten beseffen ook dat zelfs de grootste
+                            kaasjesliefhebber dat kaasjes nooit meer zou kunnen missen dan een moeder haar pasgeboren
+                            kalf mist waarvan zij net negen maanden zwanger is geweest.</p>
+                        <p>In <a rel="noopener"
+                                href="/nl/blogs/food-for-thought/waarom-veganisten-zich-juist-niet-superieur-voelen/"
+                                target="_blank" title="Waarom veganisten zich juist niet superieur voelen">dit
+                                artikel</a> ga ik hier verder op in.</p>
+                        <h3 id="11veganistenzijnaltijdzofelenbekritiserend">11. Veganisten zijn altijd zo fel en
+                            bekritiserend.</h3>
+                        <p>Dit doet me denken aan de witte mensen die in de Black Lives Matter zeiden “Ja maar als je
+                            het nou eens vrolijk en niet zo boos zou zeggen, dan zou ik naar je luisteren over racisme”.
+                        </p>
+                        <p>Dit noemen we <em>tone-policing</em> of de toon-drogreden, een soort <em>ad hominem
+                            </em>drogredenering. Hierbij wordt de focus gelegd op de emotie of toon, in plaats van in te
+                            gaan op de inhoud van het argument. Vaak omdat de inhoud van het argument confronterend of
+                            onomstotelijk is.</p>
+                        <p>Ik ben het er helemaal mee eens dat een boze toon, verheven stem en belerende vingertjes vaak
+                            niet (maar soms wel) effectief zijn voor de beweging. De emotie en urgentie komt echter
+                            ergens vandaan: deze veganist heeft het slachtoffer achter je keuze duidelijk op het
+                            netvlies en neemt het daarvoor op. Dit dier is het échte slachtoffer, en niet de persoon die
+                            onbewust nog bijdraagt aan deze onderdrukking en daarvan bewust wordt gemaakt.</p>
+                        <p>Bij andere typen onrecht en geweld zouden we de verantwoordelijke daar ook op aanspreken, en
+                            het niet maar laten omdat de dader zich dan wellicht gekwetst voelt. Als iemand op straat
+                            een oude dame, een hond of een kind in elkaar trapt, spreken we diegene ook streng en met
+                            urgentie aan.</p>
+                        <p>Feminisme is geen anti-mannenbeweging, BLM is geen anti-witte-mensen-beweging, de
+                            lhbtiq+-rechtenbeweging is geen anti-hetero-beweging en veganisme is geen anti-vleeseter
+                            beweging.</p>
+                        <p><strong>Het gaat nu even niet om jou</strong>, maar om het échte slachtoffer.</p>
+                        <h3
+                            id="12zezijnvoordatdoelgefoktalswezenietzoudenetendanhaddenzeooknietbestaanwedoenzeeenplezierdoorhenhetleventeschenken">
+                            12. Ze zijn voor dat doel gefokt / Als we ze niet zouden eten, dan hadden ze ook niet
+                            bestaan / we doen ze een plezier door hen het leven te schenken&nbsp;</h3>
+                        <p>Volgens deze logica zou het ook moreel gerechtvaardigd zijn om honden te fokken voor
+                            hondengevechten, meisjes te fokken voor prostitutie of mensen te fokken voor slavernij. Een
+                            onderdrukt en uitgebuit individu hoeft de onderdrukker nooit dankbaar te zijn, ook al had
+                            dit individu zonder de onderdrukker niet bestaan.&nbsp;</p>
+                        <p>‘Leven’ is daarnaast een bedenkelijk begrip in de context van dieren in de veehouderij. De
+                            dieren slijten in dagen in vervuilde, krappe stallen en kooien, worden zo snel en goedkoop
+                            mogelijk tot slachtgewicht gebracht of produceren zo veel mogelijk nakomelingen, borstmelk
+                            of eieren. Alle dieren in de veehouderij worden geslacht op slechts een fractie van hun
+                            natuurlijke levensverwachting, dus wordt hen écht het leven geschonken?</p>
+                        <p>Tot slot verandert het label dat wij op een dier plakken (voedsel, kleding, vriend, vervoer,
+                            wild) niks aan de perceptie van het dier zelf. In het slachthuis vindt een varken geen
+                            troost in het idee dat hij voor dat doel is gefokt. Hij wil overleven. Een moederkoe koopt
+                            er niks voor dat haar moedermelk is bestemd voor de zuivelindustrie. Zij wil haar kalf mogen
+                            houden en verzorgen. Een eendagshaantje in de eierindustrie is niet dankbaar voor die paar
+                            verschrikkelijke uren die hem zijn geschonken voordat hij wordt vergast of versnipperd.</p>
+                        <h3 id="13alswezenietopetendanoverpopulerenzedewereldkomenerteveel">13. Als we ze niet opeten,
+                            dan overpopuleren ze de wereld / komen er te veel.</h3>
+                        <p>Wij fokken en slachten ieder jaar 70 miljard veedieren voor de 7 miljard mensen op aarde. In
+                            Nederland zijn dat er 650 miljoen, dus 1,8 miljoen dieren per dag. Om zo veel dieren te
+                            kunnen slachten, worden de dieren op een enorm tempo en industriële wijze doelbewust gefokt
+                            in ‘vermeerderingsbedrijven’, meestal via kunstmatige inseminatie. <a rel="noopener"
+                                href="https://www.youtube.com/watch?v=U-OZlMoZs0A" target="_blank"
+                                data-anchor="?v=U-OZlMoZs0A">Klik hier</a> om te zien hoe dit werkt.</p>
+                        <p>Het is dus niet zo dat koeien, varkens, kippen, schapen en geiten razendsnel voortplanten in
+                            het wild en wij dierlijke producten moeten eten om de populatie onder controle te houden.
+                        </p>
+                        <p>Als we plantaardig gaan eten, dan zal de vraag naar dierlijke producten afnemen en zullen er
+                            steeds minder dieren gefokt worden. De wereld zal heus niet in één dag vegan zijn, dus het
+                            scenario dat we dan ineens met heel veel ongebruikte dieren achterblijven (‘en dat is zo
+                            zonde’) is absurd.</p>
+                        <h3 id="14alswestoppenmetzetefokkendanstervenzeuit">14. Als we stoppen met ze te fokken, dan
+                            sterven ze uit.</h3>
+                        <p>De gedomesticeerde dieren die wij eten, zijn geen natuurlijke diersoorten en hadden nooit
+                            bestaan als wij mensen hen niet actief hadden gecreëerd door jarenlange, doelbewuste
+                            genetische selectie op bepaalde kenmerken zoals explosieve spiergroei, borstmelkproductie,
+                            wolproductie, enzovoorts. Daarmee hebben wij onnatuurlijke en veelal ongezonde schepsels
+                            geknutseld die vaak niet eens meer zelfstandig kunnen voortplanten of kunnen overleven in de
+                            natuur.</p>
+                        <p>Maar toch zullen veedieren nooit helemaal uitsterven als we stoppen met het eten van vlees.
+                            Er zullen altijd mensen zijn die een paar van deze dieren blijven houden en verzorgen op een
+                            liefdevolle, respectvolle, vrijere manier.</p>
+                        <p>Daarnaast is de veehouderij de grootste oorzaak van het uitsterven van diersoorten en het
+                            verdwijnen van biodiversiteit en de natuur. Er wordt geschat dat zo’n 30 procent van al het
+                            verlies aan biodiversiteit te wijten is aan de veehouderij. Veedieren worden naar alle
+                            continenten gebracht waar hun voorouders niet voorkwamen en veroorzaken daar enorme
+                            natuurschade. Daarnaast worden lokale diersoorten afgeschoten en uitgeroeid om vee te
+                            beschermen.</p>
+                        <p>Dus als je het uitsterven van diersoorten wilt voorkomen, dan eet je geen dierlijke
+                            producten.</p>
+                        <h3
+                            id="15dierenetenelkaarookduswaaromzoudenwijdatnietmogenleeuwenetenookvleesgajeroofdierenookplantaardiglateneten">
+                            15. Dieren eten elkaar ook, dus waarom zouden wij dat niet mogen? / leeuwen eten ook vlees /
+                            ga je roofdieren ook plantaardig laten eten?</h3>
+                        <p>Het eten van vlees door mensen en door andere dieren hebben vrijwel niks met elkaar te maken
+                            en zijn vaak zelfs tegenovergesteld.</p>
+                        <p>Roofdieren moeten dieren eten om gezond te blijven en te overleven.</p>
+                        <p>Mensen hebben dierlijke producten op geen enkele manier nodig om gezond te blijven.
+                            Integendeel, het maakt ons hartstikke ziek en verhoogt onze kans op de grootste
+                            doodsoorzaken, vele chronische ziekten en vroegtijdige sterfte. Daarnaast vormt de
+                            veehouderij het allergrootste risico voor de volksgezondheid door nieuwe infectieziekten en
+                            bacteriële resistentie te veroorzaken. Wij doden dieren enkel en alleen voor plezier (smaak
+                            = eetplezier). En doden voor je plezier is iets waarvan we allemaal aanvoelen dat het moreel
+                            niet te rechtvaardigen is.</p>
+                        <p>Roofdieren zijn cruciaal voor een stabiele ecologische balans en houden de natuur in
+                            evenwicht. De veehouderij is de grootste oorzaak voor het verdwijnen van de natuur.
+                            Verantwoordelijk voor zo’n 80-90% van de kaalslag van de Amazone en zo’n 30% van al het
+                            biodiversiteitsverlies, ongeveer de helft van alle stikstofuitstoot en meer broeikasgassen
+                            dan de alle vliegtuigen, schepen, vrachtwagens en auto’s bij elkaar.</p>
+                        <p>Roofdieren vangen een natuurlijk dier dat in vrijheid en volgens z’n natuurlijke levenswijze
+                            heeft geleefd en eerlijke kansen heeft gehad om te ontsnappen. Wij eten vlees van een
+                            genetisch geselecteerd, gedomesticeerd dier dat niet eens had bestaan als wij mensen die
+                            diersoort niet hadden gecreëerd door jarenlang te knutselen. We insemineren ze hardhandig om
+                            ze in razendsnel tempo te vermeerderen, we houden ze hun hele leven gevangen in kleine
+                            ruimtes, spuiten ze vol met antibiotica en supplementen, mesten ze vet met eiwitrijk veevoer
+                            uit de Amazone of spuiten ze geforceerd vol met vet. We laden ze in een krappe vrachtwagen
+                            voor lang, angstig transport, slaan ze met peddels in hoog tempo door de slachthuizen waar
+                            we ze systematisch vergassen en vermoorden op een fractie van hun levensverwachting zonder
+                            enige kans om z’n lot te veranderen. Vervolgens worden hun lichamen fabrieksmatig versneden,
+                            gewassen, in plastic verpakt en in je supermarkt gelegd. Allemaal voor kortstondig
+                            zintuiglijk plezier. Dat doet een leeuw niet.</p>
+                        <p>In onze geschiedenis is er een periode geweest dat het voordelig en soms zelfs nodig was om
+                            te jagen om te overleven, maar dat is al lang niet meer het geval. Nu hebben we supermarkten
+                            met letterlijk duizenden gezondere, duurzamere, ethischere plantaardige producten
+                            alternatieven. Het grootste deel van onze evolutie aten we echter vrijwel uitsluitend
+                            plantaardig. Meer info en bronnen: <a
+                                href="http://plantbaseddennis.nl/natuurlijkdieet">plantbaseddennis.nl/natuurlijkdieet</a>
+                        </p>
+                        <p>Tot slot is het een slecht idee om ons gedrag en onze moraliteit te baseren op wat wilde
+                            dieren doen. Leeuwen doden elkaar en elkaars welpen regelmatig. Wilde dieren stelen en
+                            verkrachten elkaar. Is dit voor mensen ook gerechtvaardigd, alleen omdat sommige dieren het
+                            ook doen?</p>
+                        <h3 id="16wijzijnnoueenmaalintelligentersurvivalofthefittest">16. Wij zijn nou eenmaal
+                            intelligenter / Survival of the fittest.</h3>
+                        <p>Het intelligentie-argument wordt vaak gebruikt als rechtvaardiging voor het eten van vlees en
+                            andere dierlijke producten. Want “<em>survival of the fittest</em>” en “<em>might makes
+                                right</em>”. Omdat wij intelligenter zijn, zouden wij dieren mogen doden voor producten
+                            die we op geen enkele manier nodig hebben.</p>
+                        <p>Intelligentie is echter nooit een rechtvaardiging om bij anderen te doen wat je wilt, onnodig
+                            leed te veroorzaken of iemand te doden die niet dood wilt. Intelligentie bepaalt ook niet de
+                            waarde van een leven. Als we dit wel zouden accepteren, dan lopen we direct tegen een
+                            heleboel problemen aan.</p>
+                        <p>Mag iemand met een hoog IQ iemand met leerproblemen zomaar doden? Als ik slimmer ben dan jij,
+                            mag ik dan bij jou doen wat ik wil? Mag ik jou dan zomaar mishandelen en doden?</p>
+                        <p>De cognitieve vaardigheden van varkens zijn ongeveer gelijk aan die van een kind van drie
+                            jaar oud. Als we de waarde en bescherming laten afhangen van intelligentie, moeten we
+                            varkens dan niet net zo goed beschermen als kinderen met dezelfde intelligentie? Of kinderen
+                            net zo slecht als varkens?</p>
+                        <p>Varkens zijn ook intelligenter dan veel ouderen met ernstige cognitieve achteruitgang en
+                            sommige mensen met een verstandelijke beperking. Mag ik hen zomaar doden of laten lijden,
+                            alleen omdat ze minder “intelligent” zijn? Het lijkt mij heel duidelijk van niet.</p>
+                        <p>Daarnaast: with great power comes great responsibility. Juist omdat wij intelligenter en
+                            machtiger zijn, hebben wij de verantwoordelijkheid om anderen (en de planeet) te beschermen.
+                            Vergelijkbaar heeft een volwassen persoon niet het recht om alles maar te doen bij een kind
+                            en deze te laten lijden, enkel omdat de volwassene sterker en slimmer is. Integendeel, de
+                            volwassen persoon heeft daardoor een verantwoordelijkheid om het kind te beschermen.&nbsp;
+                        </p>
+                        <p>Stel even dat we intelligentie wel zouden laten bepalen wie of wat we eten, gaan we dan
+                            honden eten in plaats van varkens? Varkens zijn immers intelligenter. Of zouden we dan
+                            alleen de minst intelligente “eetbare” dieren eten, zoals insecten en schelpdieren?</p>
+                        <p>Maar als we intelligentie écht laten bepalen wie we doden en wat we eten, dan zouden we
+                            alleen we de minst intelligente eetbare organismen moeten eten waarvan we kunnen leven:
+                            planten. Zonder brein, centraal zenuwstelsel of het vermogen om te lijden. En laat dat nou
+                            net ook het beste zijn voor je gezondheid, de volksgezondheid, de natuur, het klimaat en de
+                            wereldhonger.</p>
+                        <p>Tot slot: intelligentie is sowieso een zeer subjectief begrip. De intelligentie van dieren
+                            wordt vaak beoordeeld aan de hand van hoeveel hun cognitieve vaardigheden op die van de mens
+                            lijken. Maar ieder dier is perfect intelligent in zijn eigen levenswijze en in de omgeving
+                            waarin en waarvoor het is geëvolueerd. Een rat onthoudt geuren veel sneller dan de mens. Als
+                            ratten onze intelligentie zouden moeten beoordelen, dan zouden ze ons misschien daarom wel
+                            heel laag inschatten.</p>
+                        <p>Zoals Jeremy Bentham zei: ‘De vraag is niet “kunnen ze redeneren?” noch “kunnen ze praten?”,
+                            maar “kunnen ze lijden?”’ Dieren wel, planten niet. Zie het volgende argument. &nbsp;</p>
+                        <h3 id="17maarplantenvoelenookpijn">17. Maar planten voelen ook pijn.</h3>
+                        <p>Er is geen enkele wetenschappelijke aanwijzing dat planten pijn voelen. Ze hebben geen
+                            pijnreceptoren, centraal zenuwstelsel of een brein, dus ze zijn anatomisch niet in staat om
+                            pijn te voelen. De functie van pijn is om je ervoor te waarschuwen dat je lichaam wordt
+                            beschadigd, zodat je snel kunt reageren en kunt vluchten. Planten kunnen niet vluchten, dus
+                            er is evolutionair geen reden om pijn te kunnen voelen.</p>
+                        <p>Planten hebben ook geen bewustzijn, zoals experts kraakhelder uiteenzette in een recent
+                            artikel (<a rel="noopener"
+                                href="https://link.springer.com/article/10.1007/s00709-020-01579-w"
+                                target="_blank">Mallat et al., 2020</a>). Planten kunnen niet proactief anticiperen,
+                            maar alleen reageren op waargenomen prikkels.&nbsp;</p>
+                        <p>Van dieren weten we zeker dat ze pijn en angst voelen en bewustzijn hebben. Hoewel zeer
+                            onwaarschijnlijk en al het bewijs zegt van niet, zal men zich van planten altijd blijven
+                            afvragen of er niet een ‘ander soort’ bewustzijn of pijn hebben die wij nog niet begrijpen.
+                            Als je snel moest kiezen wie je aanrijdt met de auto, een hond of een struik, zou je dan
+                            niet altijd kiezen voor degene waarvan het zeer onwaarschijnlijk is dat ze pijn voelen, in
+                            plaats van degene waarvan het zeker is?</p>
+                        <p>Maar stel even dat planten wél pijn zouden voelen en dat jij als plantenactivist planten wilt
+                            behoeden voor leed, dan alsnog kun je veel beter plantaardig eten. Er is tot wel 16 kilo
+                            planten nodig om 1 kilo vlees te produceren. Daarnaast is zo’n 90% van de kaalslag van de
+                            Amazone te wijten aan de veehouderij, waarbij elke seconde een voetbalveld aan planten wordt
+                            verwoest.</p>
+                        <p>Plantaardig eten is dus echt het meest plant-aardig.</p>
+                        <h3 id="18dierenlijdennietzoalswijdoen">18. Dieren lijden niet zoals wij doen.</h3>
+                        <p>Er wordt vaak gezegd dat dieren anders pijn ervaren en lijden dan wij, of dat helemaal niet
+                            doen.</p>
+                        <p>Hoewel ze bij lange na niet voldoende of effectief zijn, bestaan er al lange tijd wetten en
+                            bepaalde methoden om pijn en angst bij dieren in het slachthuis te verminderen. Het is ook
+                            verboden om een hond te mishandelen. Daarmee erkennen we dus al dat dieren kunnen lijden. Er
+                            bestaan bijvoorbeeld geen wetten die mij ervan behoeden om gras uit de grond te trekken.</p>
+                        <p>Dieren hebben dezelfde pijnreceptoren en hersendelen die bij ons een rol spelen in de
+                            perceptie van pijn, angst en stress. Dieren vertonen daarnaast dezelfde gedragsmatige
+                            reacties op pijn als wij: verhoogde ademhaling, stressgeluiden, heen en weer bewegen, het
+                            vermijden van de pijnprikkels en het opzoeken van pijnstilling wanneer deze beschikbaar is.
+                            Een groot wetenschappelijk consensus statement geeft aan dat vissen pijn ervaren en ook bij
+                            kreeften is dit aangetoond, omdat ze druk over hun antenne beginnen te wrijven wanneer er
+                            zuur op wordt geplaatst en stoppen met wrijven wanneer pijnstilling wordt toegediend. Pijn
+                            is evolutionair ontzettend belangrijk om aan schadelijke prikkels te kunnen ontsnappen en
+                            het zou onlogisch zijn als andere dieren dit niet hebben, maar wij mensen ineens wel.</p>
+                        <p>Nog een argument is vaak dat dieren misschien wel fysieke pijn, maar geen emotionele pijn
+                            ervaren en dus niet zo “lijden” onder de pijn. Ook dit is onwaarschijnlijk, aangezien koeien
+                            in de zuivelindustrie vaak nog dagenlang in stress loeien naar hun gestolen kalf en honden
+                            urenlange paniekreacties vertonen door scheidingsangst als ze alleen moeten blijven.</p>
+                        <p>Dan rest de vraag of dieren wel <u>evenveel</u> lijden als mensen, aangezien wij onszelf
+                            intelligenter achten, meer over onze pijn kunnen reflecteren en dus meer lijden. Hoewel het
+                            zou kunnen, kan het tegenovergestelde ook waar zijn. Wij kunnen de oorzaak en tijdelijkheid
+                            van onze pijn begrijpen, wat rust kan geven, terwijl een dier dat vaak niet begrijpt.</p>
+                        <p>Maar de exacte hoeveelheid pijn en leed is niet eens belangrijk. Dat verschilt tussen dieren,
+                            maar ook tussen mensen. Als ik meer/sneller pijn en leed ervaar dan jij, rechtvaardigt dat
+                            niet dat ik jou onnodig pijn en leed aandoe. Het gaat erom dat we pijn en leed voorkomen
+                            waar dat kan. &nbsp;</p>
+                        <p><strong>Antropomorfisme</strong> is tegenwoordig een vies woord, zeker voor een
+                            gedragsbioloog als ik. Maar we zijn te ver de andere kant op geslagen. Als alles hetzelfde
+                            is als bij mensen, van dezelfde hersenstructuren die geactiveerd worden, dezelfde hormonen
+                            die vrijkomen en dezelfde gedragsmatige reacties, dan zou het toch gek zijn als de
+                            subjectieve ervaring van pijn bij dieren ineens helemaal anders is dan bij mensen? &nbsp;
+                        </p>
+                        <p>Er is ook nog zoiets als <a rel="noopener"
+                                href="http://sync.nl/de-logica-van-wetenschap-occams-scheermes-scheert-het-gladst/"
+                                target="_blank">Occam’s razor</a>, een belangrijke wetenschappelijke wet dat uitgaat van
+                            het principe of parsimony (spaarzaamheid). Dit principe stelt dat bij concurrerende
+                            hypotheses degene die de minste tussenstappen nodig heeft om verklaard te worden, meestal de
+                            juiste is. Er moet iets heel geks zijn gebeurd in de evolutie als alle belangrijke
+                            onderdelen hetzelfde zijn gebleven, maar ergens tussen de mens en alle andere dieren de
+                            subjectieve ervaring van pijn heel anders is geworden. Dat heeft meer onlogische
+                            tussenstappen nodig dan wanneer ook deze hetzelfde is gebleven, aangezien fysieke en
+                            emotionele pijn evolutionair gezien even belangrijk is gebleven.</p>
+                        <h3
+                            id="19ikkiesalheelbewustvoorbeterdierenwelzijnbiologisch3sterrenhumaangeslachtalshetdiereengoedlevenheeftgehaddanishetgoed">
+                            19. Ik kies al heel bewust voor beter dierenwelzijn: biologisch, 3-sterren, humaan geslacht
+                            / Als het dier een goed leven heeft gehad, dan is het goed.</h3>
+                        <p>Wanneer mensen dit zeggen, geven ze dus aan dat ze om dierenwelzijn geven. Dat is mooi!
+                            Echter, de verbeteringen voor dierenwelzijn bij het Beter Leven keurmerk of biologische
+                            veehouderij zijn <strong>marginaal</strong> en slechts <strong>tijdelijk</strong>.</p>
+                        <p>Marginaal, want in de meeste gevallen hebben de dieren slechts een iets minder vreselijk
+                            leven of iets meer ruimte. Niet één, maar 1,5 A4tje per kip bijvoorbeeld. Scharrelkippen
+                            kunnen niet lekker scharrelen, maar krijgen scharrelmateriaal gestrooid in de propvolle stal
+                            en vrije-uitloop kippen hebben vaak zo weinig uitloopruimte dat het de meesten niet zal
+                            lukken om die te bereiken. Ook bij dierlijke producten met ‘beter dierenwelzijn’ worden de
+                            dieren meestal gemutileerd. De snaveltjes, hoorns en staarten worden meestal alsnog
+                            verwijderd. Ook deze dieren komen uit fabrieksmatige vermeerderingsbedrijven waar moeders
+                            keer op keer hardhandig worden geïnsemineerd en waar mannetjes als restproducten kort na de
+                            geboorte worden “vernietigd”.</p>
+                        <p>Toen ik kort bij het Beter Leven liep, was intern heel duidelijk: we mogen nóóit zeggen dat
+                            de dieren een goed leven hebben gehad, want ook dieren met 3-sterren Beter Leven hebben écht
+                            geen goed leven. Slechts een iets “beter leven”. Of iets minder verschrikkelijk. Daar neem
+                            ik zelf geen genoegen mee, net zoals we een net iets betere behandeling ook niet zouden
+                            accepteren voor andere onderdrukte, gediscrimineerde en mishandelde groepen in onze
+                            geschiedenis.</p>
+                        <p>En tijdelijk, want of het nou 3-sterren Beter Leven, biologische of gangbare dierlijke
+                            producten betreft, alle dieren worden op dezelfde manier met geweld in dezelfde vrachtwagens
+                            geforceerd en op transport gezet, belanden in precies dezelfde slachthuizen waar ze met
+                            dezelfde peddels of stroomstoters door dezelfde gangen worden gejaagd en hetzelfde bijtende
+                            gas in de longen of metalen pin op het hoofd krijgen. Ze krijgen daar absoluut geen
+                            biologische voorkeursbehandeling. Er bestaan geen lievere, biologische slachthuizen.</p>
+                        <p>Maar stel dat we wél even aannemen dat deze dieren echt een goed leven zouden hebben en
+                            gelukkig zijn. Dan kun je je afvragen wat erger is: een miserabel dier doden dat een
+                            vreselijk leven heeft of een gelukkig dier doden dat zogenaamd een goed leven heeft. Deze
+                            dieren worden alsnog op een fractie van hun natuurlijke levensverwachting gedood terwijl ook
+                            zij niet dood willen.</p>
+                        <p>“Humaan slachten” is een oxymoron. “Humaan” betekent compassie en welwillendheid tonen. Dat
+                            gaat niet samen met iemand doden die niet dood wilt, zelfs al zou diegene helemaal niet
+                            lijden. Dit is overigens nooit het geval, want het dier lijdt al tijdens het leven op de
+                            fabriek (boerderij), het urenlange stressvolle transport, de gewelddadige aankomst in het
+                            slachthuis en voordat het de gaskamer of dwangrek bereikt. Vraag jezelf af of je het zou
+                            accepteren als ik jou in je slaap humaan zou doden, zonder dat je het doorhebt.&nbsp;</p>
+                        <p>Een sprekend voorbeeld is seriemoordenaar Jeffrey Dahmer, die zijn vele slachtoffers
+                            bedwelmde voordat hij hen verkrachtte en vermoordde. De slachtoffers hebben wellicht minder
+                            geleden en hadden het moment van doodgaan niet meer in de gaten. Was hij een humane
+                            moordenaar met oog voor welzijn?&nbsp;</p>
+                        <p>Als je kiest voor dierlijke producten met beter dierenwelzijn, vraag jezelf dan altijd af of
+                            jij van plek zou willen ruilen met het dier. En of je je eigen huisdier dat exacte
+                            levensverloop inclusief dodingsmethode zou aandoen. Zo niet, dan besef je dus dat deze
+                            dieren niet echt een goed leven hebben. En waarom zou dat leven wel goed genoeg zijn voor
+                            een ander, maar niet voor jou? Dat komt vanuit een verheven houding van superioriteit.</p>
+                        <p>Tot slot is biologische veehouderij zeker niet beter voor de <a rel="noopener"
+                                href="/nl/waarom-vegan/voor-de-planeet/" target="_blank"
+                                title="Voor de planeet">planeet</a>. Er is veel meer ruimte nodig om de dieren te laten
+                            grazen, die ook nog eens langer broeikasgassen blijven uitstoten. Een grootschalig onderzoek
+                            toonde aan dat biologische veehouderij zorgt voor 6 keer meer uitstoot en 36 keer meer
+                            landgebruik (Poore et al., 2018).</p>
+                        <h3
+                            id="20jekuntmensenenanderedierennietaanelkaargelijkstellenjemoetdierennietbehandelenalsmensen">
+                            20. Je kunt mensen en andere dieren niet aan elkaar gelijk stellen / je moet dieren niet
+                            behandelen als mensen.</h3>
+                        <p>Je hoeft niet te geloven dat mensen en andere dieren gelijk zijn aan elkaar om dierlijke
+                            producten te vermijden. Je hoeft gelukkig niet te kiezen wie je doodt of wie er sterft.</p>
+                        <p>Als ik snel moest beslissen wie in met de auto doodrijd, een kind of een varken, dan zou ik
+                            het varken kiezen. Daar zouden de meeste mensen begrip voor hebben. Maar als ik die keuze
+                            niet hoef te maken en ik zou zonder enige noodzaak expres varkens gaan doodrijden voor m’n
+                            plezier, dan zou iedereen dat afkeuren.</p>
+                        <p>Hetzelfde geldt voor vlees en andere dierlijke producten eten. Je hoeft niet de keuze te
+                            maken om een ander te doden, want vlees en andere dierlijke producten zijn op geen enkele
+                            manier nodig. Je doodt een ander enkel voor plezier (smaak = eetplezier) en vanuit gewoonte
+                            of gemak.</p>
+                        <p>Je hoeft dus niet te geloven dat mensen en dieren gelijk zijn. Je hoeft alleen maar te
+                            geloven dat die ene maaltijd voor jou, of zelfs dat ene ingrediënt ín die ene maaltijd, voor
+                            jou niet meer waard is dan de vrijheid, lichamelijke zelfbeschikking en het leven van een
+                            ander.</p>
+                        <p>Je hoeft alleen te geloven dat het verwaarloosbare, tijdelijke ongemak van even dat
+                            plantaardige alternatief opzoeken in de supermarkt, of even die vraag stellen aan de ober,
+                            of het kleine verschil in smaak waar je toch snel aan went, voor jou nooit belangrijker kan
+                            zijn dan een leven vol angst en pijn, de ervaring van de gaslift in het slachthuis, de pijn
+                            van een moederkoe die haar kalf mist in de zuivelindustrie of de versnipperaar voor een
+                            eendagskuiken in de ei-industrie.</p>
+                        <p>Mensen en andere dieren zijn niet gelijk of hetzelfde. Mensen onderling ook niet en dieren
+                            onderling ook niet. Maar alle mensen en alle dieren hebben wel degelijk dezelfde intrinsieke
+                            waarde en hetzelfde recht op bescherming, vrijheid en lichamelijke zelfbeschikking. En
+                            alleen omdat mijn moeder eerder zou beschermen dan jou, betekent niet dat ik jou zonder
+                            goede reden mag mishandelen en doden.&nbsp;</p>
+                        <p>We hoeven dieren ook echt niet behandelen als mensen. Daar hebben ze niks aan. Ze hoeven niet
+                            dezelfde rechten te krijgen. Een kip heeft niks aan stemrecht, een varken heeft niks aan
+                            vrijheid van meningsuiting en een koe heeft niks aan recht op onderwijs. Dieren willen
+                            gewoon dier zijn en in vrijheid leven volgens hun soorteigen natuur.</p>
+                        <h3
+                            id="21demensheidheeftwelgrotereproblemenlatenweeerstdemensenhelpenjekuntnietiedereenhelpenmensenrechtenzijnbelangrijker">
+                            21. De mensheid heeft wel grotere problemen / laten we eerst de mensen helpen / je kunt niet
+                            iedereen helpen / mensenrechten zijn belangrijker.</h3>
+                        <p>Het is bijzonder om te zien hoeveel mensen ineens om mensenrechten en humanitaire problemen
+                            lijken te geven zodra het gaat over veganisme en dierenrechten, terwijl ze zich vrijwel
+                            nooit echt hebben ingezet voor mensenrechten.</p>
+                        <p>Dit is de veelgebruikte “Whataboutisme” drogreden, waarbij je wordt verweten je niet óók uit
+                            te spreken tegen en in te zetten voor misstand B wanneer dat doet voor misstand A.</p>
+                        <p>In dit geval is deze al helemaal onjuist. Veganisme en dierenrechten botsen niet met
+                            mensenrechten, maar gaan juist hand in hand met elkaar. Je hoeft dus niet te kiezen.</p>
+                        <p>Veganistisch leven betekent simpelweg geen dierlijke producten eten, geen dierenhuiden of
+                            vachten dragen, geen op dieren geteste cosmetica kopen en andere vormen van uitbuiting en
+                            leed van dieren vermijden. Dat is een passieve actie. Het kost je niet meer tijd. Je kunt je
+                            humanitaire activiteiten dus onverminderd voortzetten als je daarnaast ook gewoon
+                            veganistisch leeft.</p>
+                        <p>Veganisme is daarnaast op veel manieren juist cruciaal voor het beschermen van mensen.</p>
+                        <p>We produceren meer dan genoeg voedsel om de wereldbevolking overgewicht te geven, maar toch
+                            lijden ruim 900 miljoen mensen <a rel="noopener"
+                                href="/nl/waarom-vegan/voor-je-medemens/wereldhonger/" target="_blank"
+                                title="Wereldhonger">honger</a> en sterft elke zes secondes een kind aan ondervoeding.
+                            We voeren dit voedsel echter aan de 70 miljard dieren die we jaarlijks slachten om een
+                            beetje vlees en zuivel te produceren voor de rijken.</p>
+                        <p>Maar liefst 82% van de kinderen die hongerlijden, leven in landen waar voedsel wordt
+                            geëxporteerd voor vee in het westen. Als we allemaal plantaardig zouden eten, worden zij
+                            minder kwetsbaar en kunnen we deze oneerlijke voedselverdeling stoppen.</p>
+                        <p>In slachthuizen werken vaak migranten en andere kwetsbare groepen die geen andere keuze zien.
+                            <a rel="noopener" href="/nl/waarom-vegan/voor-je-medemens/arbeidsomstandigheden/"
+                                target="_blank" title="Arbeidsomstandigheden">Slachthuismedewerkers</a> lopen één van de
+                            hoogste risico’s op allerlei ziekten, ongelukken, PTSD, huiselijk geweld, verslaving,
+                            depressie en zelfmoord van alle beroepen.
+                        </p>
+                        <p>Als we stoppen met <a rel="noopener" href="/nl/waarom-vegan/voor-de-dieren/leer-wol-en-bont/"
+                                target="_blank" title="Leer, wol en bont">leer</a> dragen, voorkomen we dat in landen
+                            als India en Bangladesh zo’n 90% van de medewerkers in de leer-industrie sterft voor z’n
+                            50<sup>ste</sup> en kinderen gehandicapt worden geboren als gevolg van de giftige
+                            chemicaliën die worden gebruikt om het leer te bewerken.</p>
+                        <p>Daarnaast is veganisme belangrijk voor inheemse stammen in de Amazone die hun leefgebied
+                            verliezen en worden verjaagd, aangezien 90% van de verwoesting van de <a
+                                href="/nl/waarom-vegan/voor-de-planeet/natuur/" title="Natuur">Amazone</a> te danken is
+                            aan de veehouderij. De klimaat- en biodiversiteitscrisis is de grootste bedreiging voor de
+                            hele mensheid, maar juist de meest kwetsbare mensen in ontwikkelingslanden ondervinden als
+                            eerste de consequenties. En dat terwijl zij zelf het minst bijdragen aan het probleem. De
+                            veehouderij is de grootste oorzaak voor het verdwijnen van de natuur en een enorme bijdrager
+                            aan <a rel="noopener" href="/nl/waarom-vegan/voor-de-planeet/klimaat/" target="_blank"
+                                title="Klimaat">klimaatverandering</a>.</p>
+                        <p>Tot slot, als we allemaal veganistisch gaan leven, dan worden we vanzelf een betere,
+                            liefdevollere en respectvollere samenleving. De kans dat je een ander mens kwaad doet is
+                            klein als we het ook immoreel vinden om een kip kwaad te doen.</p>
+                        <p>Dus juist als je mensenrechten en humanitaire issues belangrijk vindt, is veganisme een
+                            logische leefstijl.</p>
+                        <h3 id="22maarhetistraditievleesendierlijkeproductenmakeneenbelangrijkonderdeeluitvantradities">
+                            22. Maar het is traditie – vlees en dierlijke producten maken een belangrijk onderdeel uit
+                            van tradities.</h3>
+                        <p>Dit is een <em>argumentum ad antiquitatem </em>drogreden, Latijn voor ‘beroep op ouderdom’,
+                            ook wel beroep op traditie, het verleden of anciënniteit om iets te rechtvaardigen omdat het
+                            al zo lang bestaat.</p>
+                        <p>Maar dat iets al heel lang wordt gedaan, rechtvaardigt niet om het te blijven doen. Traditie
+                            kan iets verklaren, maar nooit iets rechtvaardigen.</p>
+                        <p>Dat men vroeger iets deed of de wereld iets nog steeds doet, is slechts een feitelijke
+                            constatering. Het zegt niks over de morele waarde of juistheid ervan. De volgende
+                            voorbeelden illustreren dat duidelijk.</p>
+                        <p>Stierenvechten is traditie. De dolfijnenslacht in Taiji is traditie. Bij het Chinese
+                            traditionele Yulin festival worden jaarlijks 10.000 honden op brute wijze vermoord. Bij het
+                            Deense Grindadráp worden jaarlijks zo’n 800 walvissen opgejaagd en geslacht op het strand.
+                            Allemaal traditie.</p>
+                        <p>Slavernij was traditie. Vrouwenbesnijdenis was traditie. Zwarte piet was traditie.
+                            Homohuwelijk was tegen traditie. Werkende vrouwen met lichamelijke zelfbeschikking was tegen
+                            traditie. Vrijwel alle emancipatie druist tegen traditie in.</p>
+                        <p>De Azteken offerden in hun traditie 40 mensen op aan hun zonnegod. De Feniciërs verbrandden
+                            hun eigen kinderen om zich te verzoenen met hun god. In Afghanistan werden overspelige
+                            echtparen publiekelijk gestenigd. In India was het traditie dat weduwnaars zichzelf ook van
+                            het leven beroven.</p>
+                        <p>Tradities zijn niet statisch, maar verouderen en veranderen continu bij voortschrijdend
+                            inzicht. Is het geen kenmerk van een beschaafde samenleving om achterhaalde tradities aan te
+                            passen als deze leed veroorzaken en de vrijheid of lichamelijke zelfbeschikking van een
+                            ander beperken?</p>
+                        <p>Vooral rond de feestdagen wordt traditie vaak als excuus gebruikt om vlees en andere
+                            dierlijke producten te eten. Er worden in Nederland 2,7 miljoen dieren vermoord voor de
+                            kerstdiners op eerste en tweede kerstdag. Dit zijn 1.650.000 kalkoenen en kippen, 1.032.000
+                            wild (konijn en eend), 26.000 koeien, 16.000 varkens. Stuk voor stuk bewuste individuen met
+                            belangen, een voorkeur om niet te lijden en om niet te worden gedood.&nbsp;</p>
+                        <h3 id="23ikeetalmindervlees">23. Ik eet al minder vlees.</h3>
+                        <p>Allereerst: bewust minder vlees eten is een enorm belangrijke, vaak onmisbare eerste stap. Of
+                            je het nu doet voor de dieren, het klimaat, de natuur, je medemens, je gezondheid of de
+                            volksgezondheid, deze keuze laat zien dat men zich realiseert dat er iets mis is met vlees
+                            en een eerste intentie heeft om de consumptie ervan te verminderen.</p>
+                        <p>Daarnaast hebben vrijwel alle veganisten ook eerst minder vlees gegeten. Vrijwel niemand gaat
+                            van volledig vleeseter in één keer naar compleet vega of vegan. Meestal gaat dit in fases.
+                        </p>
+                        <p><a rel="noopener" href="https://faunalytics.org/reduce-or-go-veg/"
+                                target="_blank">Onderzoek</a> laat zien dat vleesverminderaars een twee keer zo grote
+                            kans hebben om te switchen naar helemaal vega dan onbewuste vleeseters. Bij flexi’s is deze
+                            kans zelfs bijna zes keer zo groot.</p>
+                        <p>Ook zijn vleesverminderaars en flexitariërs cruciaal voor de explosief groeiende vegan-markt.
+                            Het overgrote deel van de vegan producten wordt gekocht door deze grote groep en niet door
+                            de nog relatief kleine groep veganisten. Onderzoek in de VS laat zien dat als groep,
+                            vleesverminderaars en flexi’s 3 tot 4 keer meer vegan maaltijden eten dan veganisten.</p>
+                        <p>Als gevolg hiervan investeren bedrijven massaal enorme bedragen in de ontwikkeling van vegan
+                            producten, waardoor het voor iedereen steeds makkelijker, aantrekkelijker en goedkoper wordt
+                            om ook de volgende stap te zetten. De veganisten genieten ook van het groeiende aanbod.</p>
+                        <p>Als iemand zegt dat diegene al minder vlees eet, verdient dat dus een dikke duim omhoog en
+                            kun je vragen waar diegene nu tegen aanloopt om de volgende stap te zetten en hoe je diegene
+                            daarbij kunt helpen.</p>
+                        <p>Minder vlees eten is een geweldige eerste stap, maar mag mijns inziens nooit het eindstation
+                            zijn of worden gebruikt als argument om niet de volgende stap te hoeven zetten.&nbsp;“Iets
+                            minder” zouden we namelijk ook nooit accepteren als eindpunt bij andere vormen en systemen
+                            van geweld, discriminatie en ander onrecht.</p>
+                        <p>Als iemand je zou vertellen dat ze echt bewust al minder racistisch zijn, zeker elke maandag
+                            geen kinderen slaan en écht al minder stelen, wat zou je dan zeggen? Precies: hartstikke
+                            goed, maar waarom zou je het op de andere dagen nog wél doen als je eenmaal hebt
+                            gerealiseerd dat je iemand daarmee onrecht aandoet en leed berokkend?</p>
+                        <p>Elke keer dat je ervoor kiest om nog wél vlees te eten, sterft daarvoor alsnog een
+                            onschuldig, gevoelig individu die er geen boodschap aan heeft dat je het de dag daarvoor
+                            niet deed.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="article-end-separator">
+            <div class="separator-box">
+                <div class="arrows">↑ ↑ ↑</div>
+                <span>Einde Dennis' artikel</span>
+            </div>
+        </div>
+        <div class="umb-block-grid__layout-item" data-content-element-type-alias="closingNarration">
+            <section class="block__text closing-section">
+                <div class="container">
+                    <div class="col dennis-column">
+                        <h2 style="color: var(--groen); margin-top: 4rem;">Slotwoord: De Mens als Onderdeel van de
+                            Natuur</h2>
+                        <p>Met deze analyse hebben we geprobeerd de retoriek van Dennis te spiegelen aan de nuchtere
+                            feiten van de biologie en de menselijke geschiedenis. Het doel van de Vegan-Spiegel is niet
+                            om een persoonlijke keuze aan te vallen, maar om de extreme morele claims die de mens uit de
+                            natuur proberen te 'denken', kritisch te bevragen.</p>
+
+                        <p>Hierbij is het essentieel om een onderscheid te maken tussen systeem en biologie. Ik sta
+                            kritisch tegenover de grootschalige, kille bio-industrie die dieren reduceert tot anonieme
+                            productie-eenheden. Die vervreemding staat lijnrecht tegenover de werkelijke natuur. Een
+                            zelfgevangen vis, waarbij je als mens direct verantwoordelijkheid neemt voor de dood en het
+                            voedsel op je bord, is voor mij juist de ultieme vorm van verbinding met het ecosysteem. Het
+                            is de acceptatie van de kringloop waarin we allemaal leven.</p>
+
+                        <p>Echte verbinding met onze leefomgeving ontstaat niet door onszelf boven de natuurwetten te
+                            plaatsen, maar door onze rol erin te accepteren met respect en oprechte
+                            verantwoordelijkheid. De kringloop van leven en dood is geen moreel onrecht dat 'opgelost'
+                            moet worden, maar de fundamentele essentie van het ecosysteem waar wij allemaal deel van
+                            uitmaken.</p>
+
+                        <p>Bedankt voor het bekijken van deze analyse met een open blik. Hopelijk helpt deze spiegel je
+                            om voortaan de nuance te zien op de plekken waar activistische taal vaak ophoudt.</p>
+
+                        <p>&mdash; Gerbert</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+<script data-goatcounter="https://skaffa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="index.js"></script>
+
+</html>
