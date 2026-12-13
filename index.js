@@ -8,7 +8,7 @@ const weerleggingen = [
         id: 0,
         slug: "intro",
         title: "De Kafka-val (Introductie)",
-        summary: "Dennis beslist het debat vóór het begint: wie het oneens is, gelooft zijn eigen argumenten ‘vaak niet eens écht zelf’ en lijdt aan cognitieve dissonantie. Zo telt elke tegenspraak als bewijs vóór hem. Dat is geen argument, dat is een immuunsysteem. Mooiste regel: pas wie met een gedrag stopt, kan het ‘rationeel en objectief’ beoordelen. Volgens zijn eigen regel zijn ex-veganisten dus de enige objectieve rechters over veganisme. Faunalytics, de onderzoeksorganisatie die Dennis zelf aanhaalt, vond dat 84% van de Amerikanen die ooit vegetarisch of vegan werden weer stopte (ook wie het kort probeerde telt mee). Dat is een flinke jury.",
+        summary: "Dennis beslist het debat vóór het begint: wie het oneens is, gelooft zijn eigen argumenten ‘vaak niet eens écht zelf’ en lijdt aan cognitieve dissonantie. Zo kan hij elke tegenspraak uitleggen als bewijs vóór hem. Dat is geen argument, dat is een immuunsysteem. Mooiste regel: pas wie met een gedrag stopt, kan het ‘rationeel en objectief’ beoordelen. Volgens zijn eigen regel zijn ex-veganisten dus de enige objectieve rechters over veganisme. Faunalytics, de onderzoeksorganisatie die Dennis zelf aanhaalt, vond dat 84% van de Amerikanen die ooit vegetarisch of vegan werden weer stopte (ook wie het kort probeerde telt mee). Dat is een flinke jury.",
         points: ["Onfalsifieerbaar (Kafka-val)", "Zijn regel, zijn bron", "Poisoning the well"],
         sources: [
             { label: "Faunalytics (2014): 84% stopt", url: "https://faunalytics.org/a-summary-of-faunalytics-study-of-current-and-former-vegetarians-and-vegans/" }
@@ -60,7 +60,7 @@ const weerleggingen = [
         id: 5,
         slug: "5vleeskaaseneierenzijnlekkerikhoudchtvanvlees",
         title: "Vlees is lekker (Smaak en Genot)",
-        summary: "Concessie: smaak alléén rechtvaardigt niets. Maar Dennis’ methode bewijst alles, en dus niets. Probeer maar: ‘Zou je een kind in de oven schuiven omdat dat lekker ruikt? Nee? Dan dus ook geen brood bakken.’ Die zin klopt alleen als brood en kind moreel gelijk zijn, en precies dát moet nog bewezen worden. Zijn vergelijkingen met de hond en zelfs met verkrachting werken hetzelfde: ze nemen aan dat een kip in dezelfde morele categorie hoort als een mens, en presenteren die aanname daarna als conclusie. Dat is een cirkelredenering. De eerlijke discussie gaat over hoeveel een dierenleven weegt. Die voert hij niet; hij slaat haar over.",
+        summary: "Concessie: smaak alléén rechtvaardigt niets. Maar Dennis’ methode bewijst alles, en dus niets. Probeer maar: ‘Zou je een kind in de oven schuiven omdat dat lekker ruikt? Nee? Dan dus ook geen brood bakken.’ Die zin klopt alleen als brood en kind moreel gelijk zijn, en precies dát moet nog bewezen worden. Zijn andere vergelijkingen werken hetzelfde: die met de hond neemt aan dat een kip moreel gelijkstaat aan een hond, die met verkrachting dat een kip gelijkstaat aan een mens. Die aanname wordt daarna als conclusie gepresenteerd. Dat is een cirkelredenering. De eerlijke discussie gaat over hoeveel een dierenleven weegt. Die voert hij niet; hij slaat haar over.",
         points: ["Concessie: smaak ≠ rechtvaardiging", "Cirkelredenering", "Analogie neemt conclusie aan"],
         sources: []
     },
@@ -97,7 +97,7 @@ const weerleggingen = [
         id: 9,
         slug: "9veganistenproberenmijaltijdschuldigtelatenvoelen",
         title: "Schuldgevoel aanpraten",
-        summary: "Dennis’ redenering: voel je je schuldig, dan weet je diep van binnen dat hij gelijk heeft. Voel je je niet schuldig, dan heb je het onderdrukt. Er bestaat geen uitkomst waarin hij ongelijk heeft, en een stelling die niet kan falen, bewijst niets. Ongemak is ook geen moreel kompas: van een video van een openhartoperatie word je ook misselijk, en toch is chirurgie geen moord. Zijn broodvoorbeeld werkt alleen omdat brood niet bloedt. Het meet walging, geen schuld. Dat mensen slachtbeelden naar vinden, bewijst vooral dat slachten er naar uitziet. Dat wisten we al.",
+        summary: "Volgens Dennis voel je je schuldig omdat je ‘diep van binnen’ al weet dat het klopt. En wie het met hem oneens is, doet dat volgens zijn inleiding uit een onbewuste verdediging tegen cognitieve dissonantie. Zo bestaat er geen reactie die hem ongelijk kan geven, en een stelling die niet kan falen, bewijst niets. Ongemak is ook geen moreel kompas: van een video van een openhartoperatie word je ook misselijk, en toch is chirurgie geen moord. Zijn broodvoorbeeld werkt alleen omdat brood niet bloedt. Het meet walging, geen schuld. Dat mensen slachtbeelden naar vinden, bewijst vooral dat slachten er naar uitziet. Dat wisten we al.",
         points: ["Onfalsifieerbaar", "Walging ≠ moraal", "Kafka-val (deel 2)"],
         sources: []
     },
@@ -113,7 +113,7 @@ const weerleggingen = [
         id: 11,
         slug: "11veganistenzijnaltijdzofelenbekritiserend",
         title: "Veganisten zijn altijd zo fel",
-        summary: "Concessie: een boze toon maakt een argument niet fout. Maar dat beweert hier niemand. Tone policing is: ‘ik luister niet, want je bent boos.’ Ons punt is: ‘we luisteren wél, en het argument klopt niet.’ Dennis geeft bovendien zelf toe dat een boze toon vaak niet effectief is. Zijn vergelijking met Black Lives Matter werkt alleen als je al aanneemt dat vleeseters zich tot dieren verhouden zoals racisten tot zwarte mensen. Dat is opnieuw de conclusie als startpunt. Je mag schreeuwen. Je mag ook ongelijk hebben. Het een compenseert het ander alleen niet.",
+        summary: "Concessie: een boze toon maakt een argument niet fout. Maar dat beweert hier niemand. Tone policing is: ‘ik luister niet, want je bent boos.’ Ons punt is: ‘we luisteren wél, en het argument klopt niet.’ Dennis geeft bovendien zelf toe dat een boze toon vaak niet effectief is. Zijn vergelijking met Black Lives Matter werkt alleen als je al aanneemt dat de zaak van veganisten net zo vaststaat als de strijd tegen racisme. Dat is opnieuw de conclusie als startpunt. Je mag schreeuwen. Je mag ook ongelijk hebben. Het een compenseert het ander alleen niet.",
         points: ["Concessie: toon ≠ inhoud", "Geen tone policing", "Cirkelredenering (BLM)"],
         sources: []
     },
@@ -194,7 +194,7 @@ const weerleggingen = [
         id: 19,
         slug: "19ikkiesalheelbewustvoorbeterdierenwelzijnbiologisch3sterrenhumaangeslachtalshetdiereengoedlevenheeftgehaddanishetgoed",
         title: "Beter dierenwelzijn (3 sterren)",
-        summary: "Dennis citeert Science (Poore & Nemecek, 2018): biologische veehouderij zou 6 keer meer uitstoot en 36 keer meer landgebruik geven. Die studie zegt iets anders: de rundvleesboeren met de láágste impact stoten 6 keer meer uit en gebruiken 36 keer meer land dan erwten. De cijfers kloppen; ze gaan alleen over een andere wedstrijd. Eerlijke kanttekening: de echte uitkomst helpt ons niet, want plantaardig eiwit is ook schoner dan de schoonste biefstuk. Beter Leven is dus hooguit een keuze voor het dier, geen klimaatkeuze. Ook ‘marginaal’ beter blijft beter; wie elke verbetering afwijst omdat ze niet perfect is, kiest voor de status quo. En Jeffrey Dahmer? Dat Dennis een boer en een seriemoordenaar in één alinea kan zetten, bewijst niet dat ze daar samen thuishoren.",
+        summary: "Dennis citeert Science (Poore & Nemecek, 2018): biologische veehouderij zou 6 keer meer uitstoot en 36 keer meer landgebruik geven. Die studie zegt iets anders: de rundvleesboeren met de láágste impact stoten 6 keer meer uit en gebruiken 36 keer meer land dan erwten. De cijfers kloppen; ze gaan alleen over een andere wedstrijd. Eerlijke kanttekening: de echte uitkomst helpt ons niet, want plantaardig eiwit is ook schoner dan de schoonste biefstuk. Beter Leven is dus hooguit een keuze voor het dier, geen klimaatkeuze. Ook ‘marginaal’ beter blijft beter; wie elke verbetering afwijst omdat ze niet perfect is, kiest voor de status quo. En Jeffrey Dahmer? Dat Dennis humaan slachten en een seriemoordenaar in één alinea kan zetten, bewijst niet dat ze daar samen thuishoren.",
         points: ["Verkeerd geciteerd", "Eerlijke kanttekening", "Nirvana-drogreden", "Cirkelredenering (Dahmer)"],
         sources: [
             { label: "Poore & Nemecek 2018 (ScienceDaily)", url: "https://www.sciencedaily.com/releases/2018/05/180531143008.htm" },
