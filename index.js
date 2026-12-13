@@ -1,171 +1,242 @@
+// Vegan-Spiegel — herziene weerleggingen (december 2026)
+// Principe: geef toe waar Dennis gelijk heeft, val alleen aan waar hij aantoonbaar
+// fout zit: eigen tegenspraak, verkeerd geciteerde bronnen, onfalsifieerbare redeneringen.
+// Nieuw veld per kaart: 'sources' (wordt onderaan de kaart getoond als links).
+
 const weerleggingen = [
     {
         id: 0,
         slug: "intro",
-        title: "De Anatomie van Indoctrinatie (Introductie)",
-        summary: "In zijn inleiding bouwt Dennis een psychologisch fort dat fungeert als een schoolvoorbeeld van propaganda en indoctrinatie. Hij gebruikt emotionele propaganda door zware trauma’s zoals slavernij in te zetten voor chantage, terwijl hij de methodische indoctrinatie vormgeeft via de 'Kafka-trap': elk tegenargument wordt gelabeld als cognitieve dissonantie. Met een cirkelredenering over objectiviteit claimt hij dat alleen veganisten rationeel kunnen oordelen. Door dogmatisch te stellen dat er 'geen enkel valide argument' bestaat, negeert hij de biologische realiteit en probeert hij autonoom denken te vervangen door ingestudeerde ideologische reflexen.",
-        points: ["Propaganda & Indoctrinatie", "Kafka-trap", "Cirkelredenering", "Dogmatisme", "Emotionele Chantage"]
+        title: "De Kafka-val (Introductie)",
+        summary: "Dennis beslist het debat vóór het begint: wie het oneens is, gelooft zijn eigen argumenten ‘vaak niet eens écht zelf’ en lijdt aan cognitieve dissonantie. Zo telt elke tegenspraak als bewijs vóór hem. Dat is geen argument, dat is een immuunsysteem. Mooiste regel: pas wie met een gedrag stopt, kan het ‘rationeel en objectief’ beoordelen. Volgens zijn eigen regel zijn ex-veganisten dus de enige objectieve rechters over veganisme. Faunalytics, de onderzoeksorganisatie die Dennis zelf aanhaalt, vond dat 84% van de Amerikanen die ooit vegetarisch of vegan werden weer stopte (ook wie het kort probeerde telt mee). Dat is een flinke jury.",
+        points: ["Onfalsifieerbaar (Kafka-val)", "Zijn regel, zijn bron", "Poisoning the well"],
+        sources: [
+            { label: "Faunalytics (2014): 84% stopt", url: "https://faunalytics.org/a-summary-of-faunalytics-study-of-current-and-former-vegetarians-and-vegans/" }
+        ]
     },
     {
         id: 1,
         slug: "1vleesendierlijkeproductenetenisnatuurlijkmensenzijnomnivorenikbeneenechteoermanofvrouw",
         title: "Vlees eten is natuurlijk (Omnivoren/Oerman)",
-        summary: "Dennis claimt dat de mens een 'frugivoor' (vruchteter) is, maar de antropologie spreekt dit tegen. Onze hersenevolutie is juist gevoed door energierijk dierlijk vet en eiwit. Het ontbreken van klauwen is geen bewijs tegen vleesconsumptie; onze intelligentie en het gebruik van gereedschap (zoals messen en vuur) zijn onze biologische adaptaties. Bovendien is predatie een essentieel ecologisch proces, geen morele misdaad zoals moord of verkrachting. De menselijke kracht is juist onze nutritionele flexibiliteit, niet een beperking tot fruit.",
-        points: ["Naturalistische drogreden", "Cherry-picking van anatomie", "Valse analogie (predatie vs. misdaad)", "Antropologische onjuistheid"]
+        summary: "Eerst de concessie: ‘natuurlijk’ is geen moreel argument. Daar heeft Dennis gelijk, dus gebruiken we het niet. Alleen gebruikt hij het zelf wél: ‘ons hele lichaam is gebouwd voor een frugivoor dieet’. Zijn ‘99% van de evolutie van de mens’ is een tijdschaaltruc. Reken je ver genoeg terug, dan waren we het grootste deel van onze evolutie eencellig, en toch noemt niemand osmose ons natuurlijke dieet. Over hoeveel vlees onze voorouders aten, zijn onderzoekers het oneens: volgens Ben-Dor e.a. (2021) waren we zo’n twee miljoen jaar een toproofdier, volgens Barr e.a. (2022) is het bewijs voor een vleesomslag zwakker dan gedacht. Maar dierbotten met snijsporen van anderhalf miljoen jaar oud zijn er, en die zijn ouder dan onze eigen soort. ‘Vrijwel uitsluitend fruit’ beweert geen van beide studies.",
+        points: ["Concessie: natuurlijk ≠ goed", "Tijdschaaltruc", "Onderzoek verdeeld, maar niet over fruit"],
+        sources: [
+            { label: "Ben-Dor e.a. 2021", url: "https://pubmed.ncbi.nlm.nih.gov/33675083/" },
+            { label: "Barr e.a. 2022 (PNAS)", url: "https://pubmed.ncbi.nlm.nih.gov/35074877/" },
+            { label: "Snijsporen Koobi Fora (GWU)", url: "https://mediarelations.gwu.edu/node/3506" }
+        ]
     },
     {
         id: 2,
         slug: "2vleesenanderedierlijkeproductenzijnnodigomgezondenfitteblijven",
         title: "Dierlijke producten zijn nodig voor gezondheid",
-        summary: "Dennis maakt gebruik van de 'Healthy User Bias': veganisten scoren vaak beter omdat ze over het algemeen bewuster leven. De claim dat vlees ziek maakt, negeert de nuance van voedselcombinaties. Zo kan de darmwand tegen de oxidatieve effecten van heemijzer worden beschermd door het simpelweg te combineren met chlorofyl uit groene bladgroenten of calcium. Het gaat niet om het schrappen van heemijzer – een zeer biobeschikbare bron van ijzer – maar om de balans. Bovendien zijn onbewerkte producten zoals vis en eieren essentieel voor unieke voedingsstoffen (DHA/EPA) die in een plantaardig dieet alleen via kunstmatige supplementen uit laboratoria te verkrijgen zijn.",
-        points: ["Healthy User Bias", "Voedingssynergie (Chlorofyl-bescherming)", "Biobeschikbaarheid van heemijzer", "Valse generalisatie van vleessoorten"]
+        summary: "Concessie: een goed geplande vegan voeding met B12 kan gezond zijn, en vegetariërs en veganisten hebben gemiddeld een lagere bloeddruk en minder hartziekten. Maar Dennis’ ‘significant hogere kans’ op ziekte door vlees is te stellig. Voor onbewerkt rood vlees vond een grote analyse in Nature Medicine maar zwak bewijs voor een verband met darmkanker, diabetes en hartziekte, en geen voor beroerte (Lescinsky e.a., 2022). Die analyse is omstreden, en bewerkt vlees is een ander verhaal. In EPIC-Oxford verschilde de totale sterfte niet significant tussen vegetariërs en vergelijkbare vleeseters. Vegetariërs kregen er wel vaker een beroerte, veganisten vaker botbreuken (minder bij genoeg calcium en eiwit). Iedereen gaat dood, en in deze studie ongeveer even vroeg. Alleen breekt er onderweg iets anders: bij de vleeseter vaker het hart, bij de veganist vaker de heup.",
+        points: ["Concessie: kan gezond zijn", "Overclaim: ‘significant hogere kans’", "Gemengd bewijs", "Healthy user bias"],
+        sources: [
+            { label: "Lescinsky e.a. 2022", url: "https://pubmed.ncbi.nlm.nih.gov/36216940/" },
+            { label: "Kritiek: Glenn e.a. 2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129864" },
+            { label: "Appleby e.a. 2016 (sterfte)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4691673" },
+            { label: "Tong e.a. 2019 (beroerte)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6724406" },
+            { label: "Tong e.a. 2020 (botbreuken)", url: "https://link.springer.com/article/10.1186/s12916-020-01815-3" }
+        ]
     },
     {
         id: 3,
         slug: "3sommigebelangrijkevoedingsstoffenzittenalleenindierlijkeproductenendaarommoetenveganistensupplementenslikkenendatisonnatuurlijk",
         title: "Supplementen slikken is onnatuurlijk",
-        summary: "Dennis noemt dieren 'inefficiënte tussenpersonen', maar negeert de cruciale rol van bio-beschikbaarheid. Herkauwers zetten bacteriële processen om in hoogwaardige B12 die wij direct kunnen opnemen, terwijl veganisten afhankelijk zijn van industriële lab-producten. Ook voor Omega-3 is vis een 'biologische fabriek' die vetzuren (EPA/DHA) activeert voor ons brein; algenextracten zijn een technologische oplossing voor een zelfgecreëerd tekort. Bovendien bevatten planten fytaten die de opname van mineralen als ijzer en calcium blokkeren, waardoor je lichaam veel harder moet werken voor een mager resultaat.",
-        points: ["Bio-beschikbaarheid", "Anti-nutriënten (Fytaten/Oxalaten)", "Technologisch infuus vs. Natuurlijk dieet", "Bacteriële synthese"]
+        summary: "Concessie: een pil is geen moreel probleem, en ‘onnatuurlijk’ is hier net zo’n drogreden als in punt 1. Het echte punt is Dennis’ eigen tegenspraak. In punt 1 is ons lichaam ‘gebouwd’ voor plantaardig eten. In punt 3 heeft dat plantaardige dieet een B12-pil nodig om je zenuwstelsel heel te houden, omdat we ‘anders zijn gaan eten en leven’ dan waar evolutie ons op instelde. Allebei kan niet: óf evolutie is een argument, óf niet. Wij zeggen het eerlijk: vegan kan prima, mits aangevuld. Dennis schrijft dat er ‘geen enkele voedingsstof’ is waarvoor je dieren nodig hebt, en laat het woordje ‘mits’ weg.",
+        points: ["Concessie: pil ≠ probleem", "Tegenspraak (punt 1 vs 3)", "Het woordje ‘mits’"],
+        sources: []
     },
     {
         id: 4,
         slug: "4vleesendierlijkeproductenetenisnormaaliedereendoethet",
         title: "Vlees eten is de norm",
-        summary: "Hier vindt een morele gelijkschakeling plaats: Dennis verwisselt culturele constructies (zoals slavernij) met biologische constanten (predatie). Slavernij is een keuze voor onderdrukking binnen onze soort, terwijl het eten van andere organismen een fundamenteel ecologisch proces is dat elke levensvorm op aarde deelt. De menselijke biologie — onze darmen, tanden en hersenen — is vandaag de dag nog steeds die van een omnivoor. Veganisme als 'morele vooruitgang' presenteren is een 'Appeal to Progress' die de werkelijke band met onze voedselbronnen ontkent.",
-        points: ["Categorie-fout (Cultuur vs. Biologie)", "Valse Analogie", "Appeal to Progress", "Ecologische realiteit"]
+        summary: "Volledige concessie: ‘iedereen doet het’ bewijst niets. Maar Dennis’ tegenargument bewijst evenmin iets. Dat slavernij en heksenjacht ooit normaal waren, laat zien dát normen fout kunnen zijn. Het laat niet zien dat déze norm fout is. Dat heksenverbranding ooit normaal was, bewijst niet dat kaas een heks is. De vergelijking voegt geen bewijs toe, alleen de emotionele lading van slavernij. Wie wil aantonen dat vlees eten fout is, moet dat doen met argumenten over vlees, niet met de donkerste hoofdstukken uit de geschiedenis.",
+        points: ["Concessie: ad populum", "Analogie ≠ bewijs", "Geleende emotie"],
+        sources: []
     },
     {
         id: 5,
         slug: "5vleeskaaseneierenzijnlekkerikhoudchtvanvlees",
         title: "Vlees is lekker (Smaak en Genot)",
-        summary: "Dennis reduceert voeding tot een oppervlakkige 'kick' (hedonisme), maar negeert dat de hunkering naar vlees een biologisch signaal is voor essentiële nutriënten en verzadiging. De 'umami-smaak' en aroma's van dierlijke vetten zijn unieke signalen die ons lichaam herkent; de noodzaak voor een miljardenindustrie in 'vleesvervangers' bewijst juist hoe onvervangbaar de originele textuur en voedingswaarde zijn. Het gebruik van termen als 'verkrachting' voor de voedselketen is een agressieve vorm van emotionele chantage die de menselijke morele sfeer onterecht projecteert op de natuur.",
-        points: ["Biologisch signaal vs. Hedonisme", "Antropomorfisme", "Maillard-reactie (Umami)", "Emotionele manipulatie"]
+        summary: "Concessie: smaak alléén rechtvaardigt niets. Maar Dennis’ methode bewijst alles, en dus niets. Probeer maar: ‘Zou je een kind in de oven schuiven omdat dat lekker ruikt? Nee? Dan dus ook geen brood bakken.’ Die zin klopt alleen als brood en kind moreel gelijk zijn, en precies dát moet nog bewezen worden. Zijn vergelijkingen met de hond en zelfs met verkrachting werken hetzelfde: ze nemen aan dat een kip in dezelfde morele categorie hoort als een mens, en presenteren die aanname daarna als conclusie. Dat is een cirkelredenering. De eerlijke discussie gaat over hoeveel een dierenleven weegt. Die voert hij niet; hij slaat haar over.",
+        points: ["Concessie: smaak ≠ rechtvaardiging", "Cirkelredenering", "Analogie neemt conclusie aan"],
+        sources: []
     },
     {
         id: 6,
         slug: "6watikeetiseenpersoonlijkekeuzedatmoetjerespecteren",
         title: "Eten is een persoonlijke keuze",
-        summary: "Dennis stelt dat een keuze niet langer 'persoonlijk' is zodra er een slachtoffer bij betrokken is, maar hij hanteert hier een arbitraire morele grens. In een ecologische context is predatie geen schending van een persoonlijk recht, maar een overdrachtsmechanisme van energie. Door voedselconsumptie te framen als een misdaad tegen een 'iemand', negeert hij dat de mens als omnivoor een natuurlijke plek inneemt in de voedselketen. Respect voor andermans keuze is de basis van een tolerante samenleving, zeker wanneer die keuze biologisch gegrond is.",
-        points: ["Morele grensverschuiving", "Individueel recht vs. Ecologische rol", "Subjectieve definitie van 'slachtoffer'"]
+        summary: "Concessie: een keuze is niet meer puur persoonlijk zodra er een slachtoffer is. Dat is gewoon het schadebeginsel. Maar Dennis zet vlees eten in één rij met ‘een kind te slaan’ en ‘een oud vrouwtje te beroven’. In punt 20 schrijft hij zelf dat hij bij een onvermijdelijke keuze het varken zou doodrijden in plaats van het kind. Daarmee geeft hij toe dat een varken voor hem ook minder weegt dan een kind. Dan kan een karbonade niet tegelijk de morele tweeling van kindermishandeling zijn. Kies er één: gelijk gewicht (dan is punt 20 willekeur) of ongelijk gewicht (dan vallen de vergelijkingen weg).",
+        points: ["Concessie: schadebeginsel", "Tegenspraak (punt 6 vs 20)", "Valse gelijkstelling"],
+        sources: []
     },
     {
         id: 7,
         slug: "7ikwilanderenniksopleggenalsikkometenveganistenforcerenhunkeuzesenideologieopanderen",
         title: "Veganisten leggen hun ideologie op",
-        summary: "Dit argument van Dennis is een 'omgekeerde beschuldiging'. Hij stelt dat vleeseters hun wil opleggen aan dieren, om zo te rechtvaardigen dat veganisten hun ideologie aan mensen opleggen. Hij negeert echter het fundamentele verschil tussen de menselijke morele sfeer (waar we elkaars keuzes respecteren) en de biologische sfeer (waar eten noodzakelijk is). Het dwingen van anderen tot een specifiek dieet op basis van een persoonlijke overtuiging is een vorm van ideologisch imperialisme.",
-        points: ["Ideologisch imperialisme", "Valse gelijkstelling (dwang vs. consumptie)", "Projectie"]
+        summary: "Eerlijk is eerlijk: Dennis dwingt niemand. Zijn pagina is geschreven voor veganisten, en wie hem leest doet dat vrijwillig. Wij ook. Het zwakke punt zit in zijn boekhouding. Bij de vleeseter telt hij elk dier dat iets ‘opgelegd’ krijgt; bij zichzelf alleen ‘het kleine ongemak’. Maar ook plantaardige landbouw kost dierenlevens: muizen onder de tractor, nesten in de maaidorser, insecten door bestrijdingsmiddelen. Hoeveel precies weet niemand, en waarschijnlijk minder dan bij vee op akkervoer. Maar niet nul. De veldmuis in de maaidorser krijgt alleen geen documentaire. Zo wordt ‘wij leggen niemand iets op’ een kwestie van gradatie, en over gradaties verschillen redelijke mensen.",
+        points: ["Concessie: niemand wordt gedwongen", "Selectieve boekhouding", "Gradatie, geen principe"],
+        sources: [
+            { label: "Fischer & Lamey 2018 (veldsterfte)", url: "https://link.springer.com/article/10.1007/s10806-018-9733-8" },
+            { label: "Hampton e.a. 2021", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146968" }
+        ]
     },
     {
         id: 8,
         slug: "8iedereenisvrijomeigenkeuzetemaken",
         title: "Iedereen is vrij om te kiezen",
-        summary: "Dennis valt het concept van 'vrije keuze' aan door te stellen dat het dier geen keuze heeft. Dit is een antropomorfische denkfout: hij kent menselijke concepten als 'vrijheid' en 'keuze' toe aan wezens die handelen op basis van instinct en ecologische processen. De vrijheid van de mens om zijn eigen biologie te volgen en onderdeel te blijven van de natuurlijke kringloop is een essentieel recht dat niet ondergeschikt kan worden gemaakt aan een geprojecteerde menselijke moraal op dieren.",
-        points: ["Antropomorfisme", "Vrijheid vs. Instinct", "Morele soevereiniteit"]
+        summary: "Dennis: geen enkel dier kiest ervoor om geslacht te worden. Klopt. Geen enkele gans kiest ook voor de gaskar rond Schiphol, geen rat voor de ongediertebestrijder en geen mug voor de vliegenmepper. Als ‘het dier kiest niet’ het criterium is, zijn dat allemaal moorden. Wil Dennis dat niet zeggen, dan accepteert hij dat menselijke belangen soms zwaarder wegen dan die van dieren. Dan gaat de discussie niet meer over keuzevrijheid, maar over welke belangen zwaar genoeg zijn. Het keuze-argument doet dus geen werk; alles hangt aan het woord ‘nodig’. En over wat ‘nodig’ is, valt redelijk te twisten.",
+        points: ["Bewijst te veel", "Verborgen afweging", "Alles hangt aan ‘nodig’"],
+        sources: [
+            { label: "Kamervragen ganzen Schiphol", url: "https://zoek.officielebekendmakingen.nl/ah-tk-20122013-2642.pdf" }
+        ]
     },
     {
         id: 9,
         slug: "9veganistenproberenmijaltijdschuldigtelatenvoelen",
         title: "Schuldgevoel aanpraten",
-        summary: "Dennis ontkent dat veganisten schuldgevoel aanpraten en beweert dat het je eigen 'sluimerende geweten' is dat spreekt. Dit is een vorm van psychologische manipulatie (gaslighting). Het schuldgevoel dat mensen ervaren is vaak niet moreel, maar sociaal: het is de natuurlijke reactie op agressieve confrontatie en morele veroordeling. Het is een tactiek om natuurlijke handelingen te criminaliseren door gebruik te maken van emotionele shock-effecten en beelden uit de bio-industrie.",
-        points: ["Gaslighting", "Emotionele manipulatie", "Sociaal vs. Moreel schuldgevoel"]
+        summary: "Dennis’ redenering: voel je je schuldig, dan weet je diep van binnen dat hij gelijk heeft. Voel je je niet schuldig, dan heb je het onderdrukt. Er bestaat geen uitkomst waarin hij ongelijk heeft, en een stelling die niet kan falen, bewijst niets. Ongemak is ook geen moreel kompas: van een video van een openhartoperatie word je ook misselijk, en toch is chirurgie geen moord. Zijn broodvoorbeeld werkt alleen omdat brood niet bloedt. Het meet walging, geen schuld. Dat mensen slachtbeelden naar vinden, bewijst vooral dat slachten er naar uitziet. Dat wisten we al.",
+        points: ["Onfalsifieerbaar", "Walging ≠ moraal", "Kafka-val (deel 2)"],
+        sources: []
     },
     {
         id: 10,
         slug: "10veganistenvoelenzichsuperieur",
         title: "Veganisten voelen zich superieur",
-        summary: "Dennis claimt dat juist de mens die dieren eet zich superieur voelt, maar zijn hele betoog ademt morele superioriteit uit door de mens boven de natuur te plaatsen. Hij stelt dat wij 'beter' moeten zijn dan onze biologie. In werkelijkheid is de erkenning dat wij — net als elk ander dier — onderdeel zijn van een cyclus van leven en dood een vorm van nederigheid. Veganisme plaatst de mens op een moreel voetstuk buiten de natuur, wat de ultieme vorm van superioriteitsdenken is.",
-        points: ["Morele superioriteit", "Mens boven de natuur", "Vervreemding van biologie"]
+        summary: "Wat je eet maakt niemand superieur. Wat wél superieur is: beweren dat je beter weet wat een ander denkt dan die ander zelf. Dennis doet het drie keer. Mensen geloven hun argumenten ‘vaak niet eens écht zelf’, ze beseffen ‘diep van binnen’ dat hij gelijk heeft, en veganisten wisten het vroeger ‘eigenlijk diep van binnen al beter’. Telepathie is knap. Het is alleen geen argument. Wie het binnenste van een ander zo goed kent, heeft geen discussie nodig, alleen een spiegel. Dit is die spiegel.",
+        points: ["Gedachtelezen", "Morele superioriteit", "De spiegel"],
+        sources: []
     },
     {
         id: 11,
         slug: "11veganistenzijnaltijdzofelenbekritiserend",
         title: "Veganisten zijn altijd zo fel",
-        summary: "Dennis verdedigt felheid als een noodzakelijke reactie op onrecht, maar negeert dat deze agressie de dialoog juist doodt. Door de ander direct te vergelijken met slavenhouders of moordenaars, sluit hij elke rationele discussie uit. Deze 'activistische felheid' is vaker een uiting van ideologische onverzettelijkheid dan van werkelijke compassie. Het is een destructieve communicatiestijl die de werkelijkheid polariseert in 'goed' en 'fout', zonder oog voor de grijstinten van de natuur.",
-        points: ["Polarisatie", "Ad Hominem (via associatie)", "Emotionele incontinentie"]
+        summary: "Concessie: een boze toon maakt een argument niet fout. Maar dat beweert hier niemand. Tone policing is: ‘ik luister niet, want je bent boos.’ Ons punt is: ‘we luisteren wél, en het argument klopt niet.’ Dennis geeft bovendien zelf toe dat een boze toon vaak niet effectief is. Zijn vergelijking met Black Lives Matter werkt alleen als je al aanneemt dat vleeseters zich tot dieren verhouden zoals racisten tot zwarte mensen. Dat is opnieuw de conclusie als startpunt. Je mag schreeuwen. Je mag ook ongelijk hebben. Het een compenseert het ander alleen niet.",
+        points: ["Concessie: toon ≠ inhoud", "Geen tone policing", "Cirkelredenering (BLM)"],
+        sources: []
     },
     {
         id: 12,
         slug: "12zezijnvoordatdoelgefoktalswezenietzoudenetendanhaddenzeooknietbestaanwedoenzeeenplezierdoorhenhetleventeschenken",
         title: "Gefokt voor consumptie",
-        summary: "Dennis vergelijkt het houden van vee met slavernij en prostitutie, wat een extreme morele misvatting is. De wil om te overleven is een biologisch mechanisme, geen moreel recht op onsterfelijkheid. In elk ecosysteem vecht elk individu om te overleven, en toch wordt bijna elk individu uiteindelijk geconsumeerd. Door te eisen dat een dier nooit gedood mag worden, plaatst Dennis de mens boven de natuurwetten. Het schenken van leven binnen een gecontroleerde kringloop is een vorm van agrarische symbiose die al millennia standhoudt.",
-        points: ["Biologisch determinisme", "Valse analogie (slavernij/prostitutie)", "Antropocentrisch sentimentalisme"]
+        summary: "Concessie: ‘we gaven ze het leven, dus mogen we het nemen’ is een zwak argument. Bestaan is geen dienst die je achteraf factureert. Kijk wel waar Dennis’ beschrijving over gaat: ‘vervuilde, krappe stallen’, zo snel en goedkoop mogelijk naar slachtgewicht. Dat is massaproductie, en daarover zijn we het met hem eens. Het echte meningsverschil zit één stap verder: is een dier dat een goed leven had op een kleinschalig bedrijf en daarna snel wordt gedood, óók slachtoffer van onrecht? Dennis zegt ja (punt 19). Wij zeggen: het probleem is hoe een dier leeft en waarvoor we het nemen, niet dat het ooit sterft. Sterven doet elk dier, wild of niet. In een propvolle stal leven hoeft niet.",
+        points: ["Concessie: leven ≠ cadeau", "Eens over massaproductie", "Het echte verschil: leven vs. dood"],
+        sources: []
     },
     {
         id: 13,
         slug: "13alswezenietopetendanoverpopulerenzedewereldkomenerteveel",
         title: "Overpopulatie van veedieren",
-        summary: "Dennis valt hier een stropop-argument aan: niemand beweert dat koeien de wereld overnemen als we stoppen met eten. Het werkelijke argument gaat over de sociaal-economische transitie en landschapsbeheer. Veehouderij is meer dan alleen vlees; het is een bron van natuurlijke meststoffen en essentieel voor het beheer van graslanden die niet geschikt zijn voor akkerbouw. Het wegcijferen van de rol van grazers in ons ecosysteem getuigt van een gebrek aan inzicht in de agrarische kringloop.",
-        points: ["Stropop-redenering (Straw Man)", "Oversimplificatie van landbouw", "Verwaarlozing van de nutriëntenkringloop"]
+        summary: "Concessie: koeien overspoelen de wereld niet als we stoppen; hun aantal hangt af van fokken. Dennis heeft gelijk. Het interessantere argument is een ander: wat eten die dieren eigenlijk? Volgens een FAO-studie (Mottet e.a., 2017) bestaat 86% van al het veevoer wereldwijd, gemeten in droge stof, uit materiaal dat mensen niet eten: gras, stro, oogstresten, bijproducten. Eerlijke kanttekening uit dezelfde studie: vee eet ook ongeveer een derde van de wereldgraanoogst. Conclusie: dieren als restverwerkers zijn verdedigbaar, dieren die ons graan opeten veel minder. Dat pleit voor ander en minder vee, niet voor nul vee.",
+        points: ["Concessie: geen overpopulatie", "Feed vs. food (FAO)", "Minder ≠ nul"],
+        sources: [
+            { label: "Mottet e.a. 2017 (FAO)", url: "https://doi.org/10.1016/j.gfs.2017.01.001" }
+        ]
     },
     {
         id: 14,
         slug: "14alswestoppenmetzetefokkendanstervenzeuit",
-        title: "Uitsterven van gedomesticeerde soorten",
-        summary: "Dennis noemt veedieren 'onnatuurlijk geknutseld', maar negeert dat dit levend erfgoed is. Onze cultuurlandschappen en biodiversiteit zijn juist gevormd door de wisselwerking tussen mens en grazer. Een wereld zonder vee dwingt ons tot een nog intensievere, industriële akkerbouw vol bestrijdingsmiddelen om 8 miljard mensen te voeden. Het laten uitsterven van rassen omdat ze 'onnatuurlijk' zouden zijn, is een radicale vorm van ecologisch purisme die de waarde van biologische diversiteit ontkent.",
-        points: ["Ecologisch romantisme", "Beroep op de natuur (Appeal to Nature)", "Verlies van biologisch erfgoed"]
+        title: "Uitsterven & landgebruik",
+        summary: "Het sterkste wetenschappelijke argument tegen ‘vegan is optimaal’ komt uit Wageningen. Van Zanten e.a. (2018) rekenden een voedselsysteem door waarin vee alleen restromen en grasland eet. Uitkomst: 9 tot 23 gram dierlijk eiwit per persoon per dag, en ongeveer een kwart minder akkerland dan een volledig vegan systeem. De eerlijke keerzijde: dat is veel minder dan rijke landen nu eten, en vergeleken met ons huidige dieet bespaart plantaardig eten juist enorm veel land (ruim driekwart, Poore & Nemecek 2018). Het optimum op landgebruik is dus niet vegan en niet carnivoor, maar ‘restjesvreter’: het dier als afvalverwerker met rendement. Romantisch is anders. Waar is het wel.",
+        points: ["Wageningen-optimum", "Restjesvreter", "Eerlijke keerzijde"],
+        sources: [
+            { label: "Van Zanten e.a. 2018", url: "https://doi.org/10.1111/gcb.14321" },
+            { label: "Poore & Nemecek 2018 (Oxford)", url: "https://ox.ac.uk/node/1427060" }
+        ]
     },
     {
         id: 15,
         slug: "15dierenetenelkaarookduswaaromzoudenwijdatnietmogenleeuwenetenookvleesgajeroofdierenookplantaardiglateneten",
         title: "Dieren eten elkaar ook",
-        summary: "Dennis stelt dat predatie in de natuur 'eerlijk' is en door mensen 'onnodig'. Dit is een ontkenning van onze eigen biologie als omnivoor. Een leeuw doodt niet uit wreedheid, maar uit noodzaak; de mens eet vlees als onderdeel van zijn natuurlijke dieet. Het idee van een 'eerlijke strijd' is een menselijk verzinsel; de natuur kent alleen overleving. De menselijke poging om zich boven de voedselketen te verheffen door predatie als 'misdaad' te labelen, is een vorm van vervreemding van onze eigen dierlijke natuur.",
-        points: ["Inconsistentie in natuur-argumentatie", "Ontkenning van de omnivore biologie", "Appeal to Disgust (emotionele manipulatie)"]
+        summary: "Concessie: dat leeuwen vlees eten, zegt niets over wat wij moeten doen. Maar Dennis schrijft in punt 20 dat mensen en dieren ‘hetzelfde recht op bescherming’ hebben. Test: een leeuw bespringt een peuter, en we schieten de leeuw. Een leeuw bespringt een gazelle, en we filmen het en zetten er rustgevende muziek onder. Niemand, Dennis inbegrepen, behandelt het recht op bescherming van een dier als gelijk aan dat van een mens. Doe je dat wél, dan is elke natuurfilm een snuff-film. Ook zijn klimaatclaim hier wankelt. Dat vee meer uitstoot dan alle vliegtuigen, schepen, vrachtwagens en auto’s samen, noemt de FAO zelf een scheve vergelijking, omdat directe transportuitstoot wordt afgezet tegen directe plus indirecte uitstoot van vee.",
+        points: ["Tegenspraak (punt 20)", "Het roofdierprobleem", "Scheve vergelijking (FAO)"],
+        sources: [
+            { label: "FAO over vee vs. transport", url: "https://www.cgiar.org/news-events/news/fao-common-flawed-comparisons-greenhouse-gas-emissions-livestock-transport" },
+            { label: "FAO 2023: vee 12% van uitstoot", url: "https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/" }
+        ]
     },
     {
         id: 16,
         slug: "16wijzijnnoueenmaalintelligentersurvivalofthefittest",
         title: "Survival of the fittest / Intelligentie",
-        summary: "Dennis probeert intelligentie als maatstaf belachelijk te maken door te vragen of we dan ook baby's mogen eten. Dit is een categorie-fout: onze moraal is primair gericht op de bescherming van de eigen soort (biologische solidariteit). Een varken is geen mens; het toekennen van menselijke rechten aan dieren op basis van hun IQ-score is een kille, reductionistische manier van denken. 'Survival of the fittest' in de natuur gaat over aanpassing, en de mens heeft zich aangepast als een intelligente omnivoor die zijn omgeving beheert.",
-        points: ["Categorie-fout (Mens vs. Dier)", "Reductio ad Absurdum", "Biologische solidariteit"]
+        summary: "Concessie: intelligentie bepaalt niet wie beschermd wordt, en niemand beschermt een mens met een verstandelijke beperking vanwege zijn IQ. Precies. We beschermen hem omdat hij een mens is: iemands kind, lid van onze gemeenschap. Dat is geen IQ-test maar een relatie, en relaties zijn partijdig. Dennis vindt dat zelf ook: hij beschermt zijn moeder eerder dan een vreemde, en redt het kind eerder dan het varken (punt 20). Partijdigheid op soortniveau heet speciesisme. Dat is geen denkfout maar een filosofisch standpunt met serieuze verdedigers. Dennis mag het afwijzen. Hij kan alleen niet doen alsof hij het zelf niet toepast.",
+        points: ["Concessie: IQ ≠ waarde", "Relatie, geen IQ-test", "Hij doet het zelf ook"],
+        sources: [
+            { label: "Grau 2016 over Bernard Williams", url: "https://philinq.it/index.php/philinq/article/view/128" }
+        ]
     },
     {
         id: 17,
         slug: "17maarplantenvoelenookpijn",
         title: "Planten voelen ook pijn",
-        summary: "Dennis stelt dat planten geen pijn voelen omdat ze niet kunnen vluchten, maar negeert dat organismen ook zonder centraal zenuwstelsel intelligent reageren op schade (nociceptie). Het werkelijke punt is echter ecologisch: herkauwers eten voor 86% biomassa die wij *niet* kunnen eten (zoals gras en reststromen). Zonder deze dieren zouden we juist méér natuur moeten ombouwen tot akkerland voor menselijke consumptie, wat leidt tot méér totale vernietiging van leven (insecten, knaagdieren en planten).",
-        points: ["Nociceptie vs. Centraal zenuwstelsel", "Upcycling van biomassa", "Ecologische voetafdruk van akkerbouw"]
+        summary: "Dit punt geven we gewonnen. Planten hebben geen brein en geen zenuwen. Schade registreren ze wel, zelfs met glutamaat en calciumgolven die aan zenuwsignalen doen denken (Toyota e.a., 2018). Maar dat is strikt genomen geen nociceptie, want die is per definitie een proces van zenuwen. En zelfs echte nociceptie is nog geen pijn. Wie ‘planten voelen ook pijn’ roept, heeft het debat al verloren. Een sla die gilt bij het snijden is een horrorfilm, geen biologie. Ook het alternatieve onderzoek naar ‘lerende planten’ is niet bevestigd: een zorgvuldige herhaling van de bekende erwtenproef vond geen leereffect (Markel, 2020). En leren is nog geen pijn. Ook zijn rekensom klopt in de kern: vlees kost meer planten dan planten. De relevante vraag is niet of de sla lijdt, maar hoeveel land, dieren en natuur elk dieet kost. Daarover gaan punt 13 en 14, en daar is het antwoord interessanter dan ‘vegan wint altijd’.",
+        points: ["Concessie", "Schadesignaal ≠ nociceptie ≠ pijn", "Kies je gevechten"],
+        sources: [
+            { label: "Toyota e.a. 2018 (Science)", url: "https://doi.org/10.1126/science.aat7744" },
+            { label: "IASP: nociceptie vs. pijn", url: "https://pain.ucsf.edu/node/161" },
+            { label: "Markel 2020 (eLife)", url: "https://doi.org/10.7554/eLife.57614" }
+        ]
     },
     {
         id: 18,
         slug: "18dierenlijdennietzoalswijdoen",
         title: "Dieren lijden anders dan mensen",
-        summary: "Hoewel dieren pijn ervaren, projecteert Dennis menselijke existentiële angst op hen. Een dier leeft in het 'nu' en kent geen moreel concept van 'onrecht' of 'verraad'. Door dierlijk lijden gelijk te stellen aan menselijke trauma’s, verwijdert hij de discussie uit de biologie en plaatst deze in een emotionele soapserie. De erkenning dat dieren pijn voelen is juist de reden voor verantwoorde visserij en jacht, niet voor het volledig ontkennen van onze biologische rol als omnivoor.",
-        points: ["Antropomorfisme", "Biologische continuïteit vs. Identiteit", "Subjectieve beleving"]
+        summary: "Concessie: dieren lijden. Voor zoogdieren en vogels is dat nauwelijks nog omstreden, en voor vissen en kreeftachtigen wijst het bewijs steeds meer dezelfde kant op (een minderheid twijfelt, zoals Key, 2016). Kleine correctie op Dennis’ bron: de bekende proef met zuur op de voelspriet en een verdovend middel ging over garnalen (Palaemon elegans), niet over kreeften. En de onderzoekers schreven zelf dat het gedrag op pijn zou kunnen wijzen; Dennis maakt er ‘aangetoond’ van (Barr e.a., 2008). Detail, maar het past in een patroon van bronnen die net iets anders zeggen dan hij beweert (zie punt 15 en 19). Waar het om draait: dat dieren lijden, bewijst dat er iets op het spel staat. Het bewijst niet dat het enige aanvaardbare antwoord nul dieren is. Lijden verminderen en dieren houden sluiten elkaar niet uit.",
+        points: ["Concessie: dieren lijden", "Slordige bron (garnaal ≠ kreeft)", "Lijden ≠ automatisch nul"],
+        sources: [
+            { label: "Barr e.a. 2008", url: "https://doi.org/10.1016/j.anbehav.2007.07.004" },
+            { label: "Key 2016 (Animal Sentience)", url: "https://doi.org/10.51291/2377-7478.1011" }
+        ]
     },
     {
         id: 19,
         slug: "19ikkiesalheelbewustvoorbeterdierenwelzijnbiologisch3sterrenhumaangeslachtalshetdiereengoedlevenheeftgehaddanishetgoed",
         title: "Beter dierenwelzijn (3 sterren)",
-        summary: "Dennis vergelijkt de veehouderij met seriemoordenaars (Jeffrey Dahmer), wat elke rationele discussie onmogelijk maakt. Hij negeert dat biologische veehouderij een integraal onderdeel is van een gezonde bodem en biodiversiteit. Door 'humaan slachten' een oxymoron te noemen, wijst hij elke verbetering af (Nirvana Fallacy). Juist door te kiezen voor kwaliteitsvlees met respect voor het dier, neem je verantwoordelijkheid binnen de voedselketen, in plaats van die verantwoordelijkheid uit te besteden aan de anonieme industrie.",
-        points: ["Nirvana Fallacy", "Morele demonisering", "Integrale landbouw vs. Industriële mindset"]
+        summary: "Dennis citeert Science (Poore & Nemecek, 2018): biologische veehouderij zou 6 keer meer uitstoot en 36 keer meer landgebruik geven. Die studie zegt iets anders: de rundvleesboeren met de láágste impact stoten 6 keer meer uit en gebruiken 36 keer meer land dan erwten. De cijfers kloppen; ze gaan alleen over een andere wedstrijd. Eerlijke kanttekening: de echte uitkomst helpt ons niet, want plantaardig eiwit is ook schoner dan de schoonste biefstuk. Beter Leven is dus hooguit een keuze voor het dier, geen klimaatkeuze. Ook ‘marginaal’ beter blijft beter; wie elke verbetering afwijst omdat ze niet perfect is, kiest voor de status quo. En Jeffrey Dahmer? Dat Dennis een boer en een seriemoordenaar in één alinea kan zetten, bewijst niet dat ze daar samen thuishoren.",
+        points: ["Verkeerd geciteerd", "Eerlijke kanttekening", "Nirvana-drogreden", "Cirkelredenering (Dahmer)"],
+        sources: [
+            { label: "Poore & Nemecek 2018 (ScienceDaily)", url: "https://www.sciencedaily.com/releases/2018/05/180531143008.htm" },
+            { label: "Our World in Data", url: "https://ourworldindata.org/less-meat-or-sustainable-meat" }
+        ]
     },
     {
         id: 20,
         slug: "20jekuntmensenenanderedierennietaanelkaargelijkstellenjemoetdierennietbehandelenalsmensen",
         title: "Mens en dier zijn niet gelijk",
-        summary: "Dennis gebruikt extreme voorbeelden (varkens expres doodrijden) om vlees eten als 'onnodig' te bestempelen. Hij negeert dat predatie een diepe biologische relatie is tussen mens en natuur, geen triviale 'snack'. Onze moraal begint bij biologische solidariteit met onze eigen soort. Het toekennen van menselijke rechten aan dieren op basis van willekeurige criteria zoals 'pijn' is een morele keuze, geen biologisch feit. De mens heeft een unieke plek ín de voedselketen, niet erbuiten.",
-        points: ["Biologische solidariteit", "Intentionality Fallacy", "Soort-specifieke moraal"]
+        summary: "Dennis: alle mensen en alle dieren hebben ‘dezelfde intrinsieke waarde’. Neem hem letterlijk. Insecten zijn dieren. Dan is elke zomeravond met een vliegenmepper een bloedbad en elke voorruit na een rit over de A2 een massagraf. Dat bedoelt hij vast niet. Maar dan hebben niet alle dieren dezelfde waarde, en zijn we aan het wegen. Hij weegt zelf ook: bij een onvermijdelijke keuze rijdt hij het varken dood, niet het kind. Als hun waarde echt gelijk was, was dat een muntworp geweest. En zodra het om wegen gaat, houdt ‘geen enkel valide argument’ geen stand, want wegingen kunnen redelijk verschillend uitvallen.",
+        points: ["Neem hem letterlijk", "Tegenspraak", "Van principe naar weging"],
+        sources: []
     },
     {
         id: 21,
         slug: "21demensheidheeftwelgrotereproblemenlatenweeerstdemensenhelpenjekuntnietiedereenhelpenmensenrechtenzijnbelangrijker",
         title: "Mensenrechten vs. Dierenrechten",
-        summary: "De claim dat graan voor vee naar hongerige kinderen in Afrika zou kunnen, is een economische fabel. Honger is een probleem van armoede en politiek, niet van graantekort. Bovendien eten herkauwers hoofdzakelijk gras en stro — stoffen die mensen niet kunnen verteren. Veehouderij zet dit 'afval' om in hoogwaardige eiwitten voor de mens. Door het dier weg te halen, gooi je een gigantische voedselbron weg en maak je de mensheid méér afhankelijk van kwetsbare, industriële monoculturen.",
-        points: ["Upcycling (Stro naar eiwit)", "Economische oversimplificatie", "Luxury Beliefs"]
+        summary: "Concessie: veganisme botst niet met mensenrechten, en ‘eerst de mensen’ is vaak whataboutism. Maar Dennis’ cijfers wankelen. Honger draait vooral om oorlog en armoede: volgens Action Against Hunger woont 85% van de mensen in een hongercrisis in een land met gewapend conflict. Bij zijn ‘82%’ van de hongerende kinderen staat geen bron, en ook zijn eigen wereldhonger-pagina noemt het getal niet; het duikt vooral op bij campagnesites zonder primaire bron. En zijn slotsom, dat respect voor dieren ‘vanzelf’ tot respect voor mensen leidt, is al getest: in november 1933 voerde nazi-Duitsland een uitgebreide dierenbeschermingswet in. Nee, dat betekent níét dat veganisten nazi’s zijn. Het betekent dat ‘vanzelf’ niet klopt.",
+        points: ["Concessie: geen botsing", "Honger = conflict & armoede", "Bron onvindbaar", "‘Vanzelf’ weerlegd (1933)"],
+        sources: [
+            { label: "Action Against Hunger", url: "https://www.actionagainsthunger.org.uk/why-hunger/world-hunger-facts" },
+            { label: "Tierschutzgesetz 1933 (GHDI)", url: "https://germanhistorydocs.org/en/nazi-germany-1933-1945/animal-protection-law-november-24-1933" }
+        ]
     },
     {
         id: 22,
         slug: "22maarhetistraditievleesendierlijkeproductenmakeneenbelangrijkonderdeeluitvantradities",
         title: "Beroep op traditie",
-        summary: "Dennis vergelijkt het eten van vlees met verwerpelijke tradities zoals kinderoffers of slavernij (Argumentum ad Antiquitatem). Dit is een intellectuele dwaling: slavernij is een culturele keuze om soortgenoten te onderdrukken, terwijl predatie een biologische constante is die al miljoenen jaren de basis van leven vormt. Tradities rondom voedsel vieren onze verbinding met de natuur en de cyclus van het leven. Het wegzetten van deze diepgewortelde gebruiken als 'barbaars' is een vorm van moreel imperialisme die de menselijke biologie ontkent.",
-        points: ["Biologische constante vs. Culturele traditie", "Valse gelijkstelling (kinderoffers/slavernij)", "Moreel imperialisme", "Evolutie van de cultuur"]
+        summary: "Concessie: dat iets oud is, maakt het niet goed. Maar ook hier bewijst Dennis’ lijst alleen dat tradities fout kúnnen zijn, niet dat het kerstdiner er een is. Azteekse mensenoffers naast een kalkoen zetten is geen redenering; het is decor. En de lijst is niet eens nagekeken: hij schrijft dat het in India traditie was dat ‘weduwnaars’ zichzelf van het leven beroofden. Sati ging over weduwen. Wie zijn gruwelvoorbeelden niet checkt, moet voorzichtig zijn met anderen ‘onwetende’ noemen. Wat hij weglaat: traditie is geen bewijs, maar wel informatie. Een gebruik dat eeuwen overleeft, loste vaak ooit een echt probleem op. Eerst begrijpen, dan pas afschaffen.",
+        points: ["Concessie: oud ≠ goed", "Decor, geen argument", "Niet nagekeken (sati)", "Chesterton’s hek"],
+        sources: []
     },
     {
         id: 23,
         slug: "23ikeetalmindervlees",
         title: "Ik eet al minder vlees",
-        summary: "Dennis ziet 'minder vlees eten' slechts als een opstapje naar zijn eindstation: 100% veganisme. Hij gebruikt hier de 'Foot-in-the-door'-techniek om je naar een extreem standpunt te trekken. Echter, bewust minder vlees eten kan ook een einddoel op zich zijn, waarbij kwaliteit, lokale herkomst en nutriëntendichtheid centraal staan. De vergelijking dat je 'racisme ook niet voor de helft accepteert' is een valse analogie die een gezond dieet criminaliseert. Een bewuste omnivoor kiest voor balans, niet voor een ideologisch gedreven laboratorium-dieet.",
-        points: ["Foot-in-the-door techniek", "Valse analogie (racisme/geweld)", "Kwaliteit boven kwantiteit", "Ideologisch eindstation vs. Biologische balans"]
+        summary: "Dennis noemt minder vlees een eerste stap en zegt eerlijk wat het eindstation is. Geen manipulatie dus, wel een aanname: dat nul het doel is. Volgens het Wageningse onderzoek uit punt 14 is ‘veel minder, maar niet nul’ op landgebruik de uitkomst van een rekensom, geen tussenstop. Daarom gaat zijn vergelijking met iemand die op maandag geen kinderen meer slaat niet op: bij kinderen slaan bestaat geen optimum boven nul, bij vee op restromen wel. Of je dat optimum moreel aanvaardbaar vindt, hangt af van hoeveel je een dierenleven laat wegen. Maar dan is het een afweging, geen racisme. Minder vlees is geen halve maatregel. Het kan de hele zijn.",
+        points: ["Eerlijk eindstation, verborgen aanname", "Optimum ≠ nul", "Valse analogie"],
+        sources: [
+            { label: "Van Zanten e.a. 2018", url: "https://doi.org/10.1111/gcb.14321" }
+        ]
     }
 ];
 
@@ -178,7 +249,7 @@ function bouwPaginaOp() {
     weerleggingen.forEach((data) => {
         // Zoek naar de titel OF de specifieke intro sectie
         const titleElement = document.getElementById(data.slug);
-        
+
         if (titleElement) {
             // Maak een nieuwe container voor deze specifieke sectie
             const sectionWrapper = document.createElement('div');
@@ -195,11 +266,11 @@ function bouwPaginaOp() {
 
             // Voeg de titel toe aan de wrapper
             titleElement.parentNode.insertBefore(sectionWrapper, titleElement);
-            
+
             // Verzamel alle elementen tot de volgende H3 (of einde parent)
             let current = titleElement;
             const elementsToMove = [];
-            
+
             while (current && (current === titleElement || current.tagName !== 'H3')) {
                 const next = current.nextElementSibling;
                 elementsToMove.push(current);
@@ -222,6 +293,11 @@ function updateCard(data) {
         return;
     }
 
+    // Nieuw: bronnen onderaan de kaart (alleen als de kaart er heeft)
+    const bronnen = (data.sources && data.sources.length)
+        ? `<div class="card-sources" style="margin-top:1rem; font-size:0.8rem; line-height:1.5; color:white; opacity:0.85;">Bronnen: ${data.sources.map(s => `<a href="${s.url}" target="_blank" rel="noopener" style="color:white; text-decoration:underline;">${s.label}</a>`).join(' · ')}</div>`
+        : '';
+
     card.innerHTML = `
         <div class="logic-card-content">
             <span class="card-label">${data.id === 0 ? 'Introductie' : 'Fileer-Punt #' + data.id}</span>
@@ -230,6 +306,7 @@ function updateCard(data) {
             <div class="tag-container" style="display:flex; flex-wrap:wrap; gap:5px;">
                 ${data.points.map(p => `<span class="logic-tag">${p}</span>`).join('')}
             </div>
+            ${bronnen}
         </div>
     `;
     card.classList.add('visible');
@@ -244,7 +321,7 @@ function activeerObserver() {
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             const section = entry.target;
-            
+
             // Afsluitende sectie logica
             if (section.classList.contains('closing-section')) {
                 if (entry.isIntersecting) {
@@ -277,10 +354,10 @@ function activeerObserver() {
                 document.querySelectorAll('.argument-section.highlight').forEach(el => {
                     el.classList.remove('highlight');
                 });
-                
+
                 // Voeg highlight toe aan de huidige sectie
                 section.classList.add('highlight');
-                
+
                 const slug = section.dataset.id;
                 const argumentData = weerleggingen.find(w => w.slug === slug);
                 if (argumentData) {
@@ -288,7 +365,7 @@ function activeerObserver() {
                 }
             } else if (!entry.isIntersecting && section.classList.contains('highlight')) {
                 section.classList.remove('highlight');
-                
+
                 const sections = Array.from(document.querySelectorAll('.argument-section'));
                 const visibleSections = sections.filter(s => {
                     const rect = s.getBoundingClientRect();
@@ -324,7 +401,7 @@ function activeerObserver() {
         if (hh) {
             const hhRect = hh.getBoundingClientRect();
             const highlighted = document.querySelector('.argument-section.highlight');
-            
+
             if (hhRect.top > 50) {
                 // We zijn boven de drempel: alles verbergen
                 if (highlighted) highlighted.classList.remove('highlight');
@@ -336,7 +413,7 @@ function activeerObserver() {
                     // Check of we niet al een ander argument (zoals #1) in beeld hebben
                     const argument1 = document.getElementById('1vleesendierlijkeproductenetenisnatuurlijkmensenzijnomnivorenikbeneenechteoermanofvrouw');
                     const arg1Rect = argument1 ? argument1.getBoundingClientRect() : null;
-                    
+
                     if (!arg1Rect || arg1Rect.top > window.innerHeight * 0.5) {
                         if (highlighted) highlighted.classList.remove('highlight');
                         intro.classList.add('highlight');
